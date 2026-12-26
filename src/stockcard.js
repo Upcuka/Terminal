@@ -148,7 +148,7 @@
     const d = (host && host.closest('[data-draw]') || host || {}).dataset || {};
     const k = String(d.draw || '').slice(0, 2);
     let ctx = HEAT[k] ? HEAT[k][2] : '';
-    if (!ctx && /^fa/.test(d.draw || '')) ctx = window.FAuni && /^(ndx|usall)$/.test(window.FAuni()) ? 'us' : 'bist';
+    if (!ctx && /^fa/.test(d.draw || '')) ctx = window.FAuni && /^(ndx|usall|usnx)$/.test(window.FAuni()) ? 'us' : 'bist';
     if (open(sym, ctx)) e.preventDefault();
   });
 })();
