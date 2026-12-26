@@ -1,0 +1,10 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s https://thedifference4.github.io/Terminal/ -o /tmp/i.html
+          echo "live tf-hm: $(grep -c 'tf-hm' /tmp/i.html) usnx: $(grep -c usnx /tmp/i.html) size $(wc -c < /tmp/i.html)"
+          curl -sI https://thedifference4.github.io/Terminal/ | grep -i "last-modified\|age:\|cache-control"
