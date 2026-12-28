@@ -1,10 +1,23 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 16:18 Istanbul
+updated: 2026-12-28 17:02 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 17:02	ETYAT	EURO TREND YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	25.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 51. Hafta				1718065
+2026-12-28 17:02	HLGYO	HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim	Bedelsiz Sermaye Artırımına İlişkin Esas Sözleşme Değişikliğinin Tescili	Özel durum	STT	-			2	1718064
+2026-12-28 17:02	ETYAT	EURO TREND YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1718060
+2026-12-28 16:59	EUYO	EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	25.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 51. Hafta				1718057
+2026-12-28 16:59	EUYO	EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1718056
+2026-12-28 16:51	CAGFA	ÇAĞDAŞ FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFCGDF62721 ISIN Kodlu 29/06/2027 Vadeli Bono İhracı	Özel durum	STT	-				1718045
+2026-12-28 16:48		MERKEZİ KAYIT KURULUŞU A.Ş.	Borsada İşlem Gören Tipe Dönüşüm Duyurusu	DÖNÜŞÜM	Borsa/kurum	STT	-				1718042
+2026-12-28 16:38	ISYAT	İŞ YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	25.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 51. Hafta				1718031
+2026-12-28 16:35	DGGYO	DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Değerleme Raporu	D Ofis Maslak Değerleme Raporu	Diğer	ODA	-			1	1718029
+2026-12-28 16:32	CAGFA	ÇAĞDAŞ FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFCGDFA2629 ISIN Kodlu İhracın 2. Faiz Oranının Belirlenmesi	Özel durum	STT	-				1718017
+2026-12-28 16:27	DGGYO	DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Değerleme Raporu	Doğuş Center Etiler Değerleme Raporu (16-17 nl bb)	Diğer	ODA	-			1	1718009
+2026-12-28 16:26	YEOTK	YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim Derecelendirme Sözleşmesi İmzalanması Hk.	Özel durum	ODA	-				1718008
+2026-12-28 16:22	DGGYO	DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Değerleme Raporu	Doğuş Center Maslak Değerleme Raporu (DCM)	Diğer	ODA	-			1	1718001
 2026-12-28 16:10	RTALB	RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.	Olağan Dışı Fiyat ve Miktar Hareketleri	Olağan Dışı Fiyat ve Miktar Hareketleri Hakkında	Özel durum	ODA	-				1717976
 2026-12-28 15:52	TBY,TEBYT	TEB YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	30-31 Aralık 2026 Tarihlerinde İşlem Sıralarının Geçici Olarak Kapatılması	Özel durum	ODA	-			1	1717919
 2026-12-28 15:51	OZYSR	ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.	Özel Durum Açıklaması	Amerika Birleşik Devletleri ("ABD") Pazarındaki Ticari Faaliyetlerimiz, 2027 Yılı Sipariş Beklentilerimiz ve Stratejik Yatırım Planlarımız Hakkında	Özel durum	ODA	-				1717918
@@ -951,6 +964,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 16:32	AVOD	A.V.O.D. KURUTULMUŞ GIDA VE TARIM ÜRÜNLERİ SANAYİ TİCARET A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	2025 yılı A Grubu İmtiyazlı Pay Sahipleri Olağan Genel Kurul Toplantısı'nın Ertelenmesi Hk.	Özel durum	STT	-			2	1715167
 2026-12-22 16:19	AVOD	A.V.O.D. KURUTULMUŞ GIDA VE TARIM ÜRÜNLERİ SANAYİ TİCARET A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	2025 Yılı Olağan Genel Kurul Toplantısının Ertelelenmesi Hk	Özel durum	STT	-			4	1715135
 2026-12-22 16:04	BLKOM	BİLKOM BİLİŞİM HİZMETLERİ A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFBLKMA2625 ISIN Kodlu Kodlu Tahvilin 2. Kupon ve İtfa Ödemesi	Özel durum	STT	-				1715119
-2026-12-22 15:43	HAYVK	HAYAT VARLIK KİRALAMA A.Ş.	Tertip İhraç Belgesi	Tertip İhraç Belgeleri Hk.	Diğer	ODA	-			2	1715072
-2026-12-22 15:35	OZYSR	ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.	Özel Durum Açıklaması	Şirketimizin Potansiyel Stratejik İşbirliği Görüşmelerinin Sonuçlanması	Özel durum	ODA	-				1715046
 ```
