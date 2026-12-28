@@ -1,10 +1,17 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 10:41 Istanbul
+updated: 2026-12-28 11:02 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 10:59	SNICA	SANİCA ISI SANAYİ A.Ş.	Özel Durum Açıklaması	Radyatör Ürünlerinin Yurtdışı Satışına İlişkin Sözleşme İmzalanması	Özel durum	ODA	-				1717659
+2026-12-28 10:49	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	LOGO Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirilen İşlemler 14.12.2026-25.12.2026	Diğer	ODA	-				1717652
+2026-12-28 10:49	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	ORGE Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirilen İşlemler 14.12.2026-25.12.2026	Diğer	ODA	-				1717651
+2026-12-28 10:48	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	ENJSA Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirilen İşlemler 14.12.2026-25.12.2026	Diğer	ODA	-			1	1717650
+2026-12-28 10:48	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	Varant ve Sertifika PY Alım Satım Bildirimi	Özel durum	ODA	-			1	1717649
+2026-12-28 10:48	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	21.12.2026 - 25.12.2026 Tarih Aralığında Gerçekleşen Borsa Yatırım Fonları Piyasa Yapıcı İşlemleri	Diğer	ODA	-			1	1717648
+2026-12-28 10:48	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	28.12.2026 Vadeli Borçlanma Aracının İtfası	Özel durum	STT	-				1717647
 2026-12-28 10:40	ZERGY	ZERAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Portföyde Yatırım Amaçlı Gayrimenkullerin Belirlenmesi	Özel durum	ODA	-			1	1717640
 2026-12-28 10:26	AFB,AKTIF	AKTİF YATIRIM BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Finansman Bonosu İhracı: TRFAKYB72713	Özel durum	STT	-				1717625
 2026-12-28 10:24	DNFIN	DENİZ FİNANSAL KİRALAMA A.Ş.	İhraç Tavanına İlişkin Bildirim	İhraç tavanının onaylanması	Özel durum	STT	-			2	1717622
@@ -942,6 +949,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 10:38	CANTE	ÇAN2 TERMİK A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Kurumsal Yönetim Bilgi Formu Güncelleme	Diğer	ODA	-				1714735
 2026-12-22 10:37	CANTE	ÇAN2 TERMİK A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-1	Kurumsal Yönetim Bilgi Formu Güncelleme	Diğer	ODA	-				1714734
 2026-12-22 10:37	CANTE	ÇAN2 TERMİK A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1714733
-2026-12-22 10:28	KTKVK	KT KİRA SERTİFİKALARI VARLIK KİRALAMA A.Ş.	Tertip İhraç Belgesi	Tertip İhraç Belgesi 10 Milyar TL	Diğer	ODA	-			1	1714718
-2026-12-22 10:14	CRDFA	CREDITWEST FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFTPFCA2612 ISIN Kodlu Bono İtfası Yapılmıştır.	Özel durum	STT	-				1714690
 ```

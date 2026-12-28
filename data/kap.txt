@@ -1,9 +1,11 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-28 10:42 Istanbul
+updated: 2026-12-28 11:03 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-28	SNICA	Yeni iş	Radyatör Ürünlerinin Yurtdışı Satışına İlişkin Sözleşme İmzalanması	KAP	https://www.kap.org.tr/tr/Bildirim/1717659
+2026-12-28	AKM	Finansman	28.12.2026 Vadeli Borçlanma Aracının İtfası	KAP	https://www.kap.org.tr/tr/Bildirim/1717647
 2026-12-28	ZERGY	Yatırım	Portföyde Yatırım Amaçlı Gayrimenkullerin Belirlenmesi	KAP	https://www.kap.org.tr/tr/Bildirim/1717640
 2026-12-28	AFB	Finansman	Finansman Bonosu İhracı: TRFAKYB72713	KAP	https://www.kap.org.tr/tr/Bildirim/1717625
 2026-12-28	DNFIN	Finansman	8.000.000.000.-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu	KAP	https://www.kap.org.tr/tr/Bildirim/1717621
@@ -96,7 +98,6 @@ date	code	type	summary	source	url
 2026-12-25	EUREN	Özel durum	Teşvik Belgesi Kapama Başvurusu	KAP	https://www.kap.org.tr/tr/Bildirim/1717255
 2026-12-25	MARBL	Birleşme	Ocak ruhsatı devralımı	KAP	https://www.kap.org.tr/tr/Bildirim/1717250
 2026-12-25	ERGLI	Finansman	Finansman Bonosunun İtfası	KAP	https://www.kap.org.tr/tr/Bildirim/1717247
-2026-12-25	USAK	Finansman	Borçlanma Aracı Ödemesine İlişkin Açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1717237
 2026-12-25	OTKAR	Sermaye	Tahsisli Sermaye Artırımı İhraç Belgesinin Onaylanması	KAP	https://www.kap.org.tr/tr/Bildirim/1717199
 2026-12-25	HOROZ	Özel durum	Gaziantep Lojistik Merkezi'nin Faaliyete Geçmesi	KAP	https://www.kap.org.tr/tr/Bildirim/1717191
 2026-12-25	GENIL	Temettü	Yönetim Kurulu'nun Kâr Payının ikinci ve üçüncü Taksit Dağıtım Tarihine İlişkin Kararı	KAP	https://www.kap.org.tr/tr/Bildirim/1717169
@@ -163,5 +164,4 @@ date	code	type	summary	source	url
 2026-12-24	DERHL	Yatırım	Yatırımcı İlişkileri Yöneticisi Ataması İçin Ek Süre Talebi	KAP	https://www.kap.org.tr/tr/Bildirim/1716714
 2026-12-24	EUKYO	Özel durum	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	KAP	https://www.kap.org.tr/tr/Bildirim/1716662
 2026-12-24	ETYAT	Özel durum	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	KAP	https://www.kap.org.tr/tr/Bildirim/1716661
-2026-12-24	EUYO	Özel durum	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	KAP	https://www.kap.org.tr/tr/Bildirim/1716660
 ```
