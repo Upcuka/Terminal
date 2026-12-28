@@ -1,31 +1,31 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-28 10:43 Istanbul
+updated: 2026-12-28 12:18 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-28	Politika	Miraç Kandili 2027. Miraç Kandili ne zaman, hangi gün idrak edilecek?	NTV	https://www.ntv.com.tr/turkiye/galeri-mirac-kandili-2027-mirac-kandili-ne-zaman-hangi-gun-idrak-edilecek-1757579
-2026-12-28	Politika	Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor	NTV	https://www.ntv.com.tr/turkiye/galeri-sinirin-sifir-noktasinda-20-derecede-vatan-nobeti-hudut-kartallari-gecit-vermiyor-1757584
-2026-12-28	Politika	Trump: Küba'ya önleyici saldırı başlattık	NTV	https://www.ntv.com.tr/turkiye/trump-kubaya-onleyici-saldiri-baslattik-1757585
+2026-12-28	Politika	Mersin'de uyuşturucu operasyonu. Bakan Gürlek: 903 ton arek cevizinde uyarıcı madde tespit edildi	NTV	https://www.ntv.com.tr/turkiye/mersinde-uyusturucu-operasyonu-bakan-gurlek-903-ton-arek-cevizinde-uyarici-madde-tespit-edildi-1757603
+2026-12-28	Politika	Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama	NTV	https://www.ntv.com.tr/turkiye/pendik-anadolu-lisesi-muduru-ismail-bayramin-olumunde-iki-tutuklama-1757601
+2026-12-28	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 28 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-28-aralik-2026-1757541
+2026-12-28	Politika	TKP, ABD'nin Küba'ya saldırı sonrası eylem çağrısı yaptı	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/tkp-abd-nin-kuba-ya-saldiri-sonrasi-eylem-cagrisi-yapti-2568614
 2026-12-28	Politika	Osman Kavala'dan yeni açıklama: 'İnsan hayatıyla oynamak bu kadar kolay olmamalı'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/osman-kavala-dan-yeni-aciklama-insan-hayatiyla-oynamak-bu-kadar-kolay-olmamali-2568596
 2026-12-28	Politika	'Yüksek fiyat' tepkilerine yanıt verdi: Bakan Uraloğlu'ndan 'İstanbul Havalimanı' açıklaması	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yuksek-fiyat-tepkilerine-yanit-verdi-bakan-uraloglu-ndan-istanbul-havalimani-aciklamasi-2568572
-2026-12-28	Politika	Özgür Özel'den 'fon vurgunu tahliyelerine' sert tepki! İlk kez açıkladı: 'Bize bu bilgi geldikten iki gün sonra...'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-den-fon-vurgunu-tahliyelerine-sert-tepki-ilk-kez-acikladi-bize-bu-bilgi-geldikten-iki-gun-sonra-2568562
-2026-12-28	Ekonomi	TCMB'den "Yapay Zeka Yatırımları Türkiye'nin Küresel İhracattaki Payını Nasıl Etkiliyor?" analizi	AA	https://www.aa.com.tr/tr/yapay-zeka/tcmbden-yapay-zeka-yatirimlari-turkiyenin-kuresel-ihracattaki-payini-nasil-etkiliyor-analizi/4172955
-2026-12-28	Ekonomi	Borsa güne düşüşle başladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4172908
-2026-12-28	Ekonomi	Küresel piyasalar yılın son haftasına negatif başladı	AA	https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-yilin-son-haftasina-negatif-basladi/4172861
-2026-12-28	Ekonomi	Trump, Fed'i ABD'nin "en büyük ve en tehlikeli düşmanı" olarak nitelendirdi	AA	https://www.aa.com.tr/tr/ekonomi/trump-fedi-abdnin-en-buyuk-ve-en-tehlikeli-dusmani-olarak-nitelendirdi/4172834
-2026-12-27	Ekonomi	Bitcoin yeniden 50 bin doların üzerine çıktı	AA	https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761
-2026-12-27	Ekonomi	Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584
-2026-12-28	Dünya	ABD Başkanı Trump, Küba’ya karşı saldırı başlattıklarını duyurdu	AA	https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-saldiri-baslattiklarini-duyurdu/4172917
-2026-12-28	Dünya	Singapur'da, Nvidia çiplerinin aktarılmasında rol oynadığı iddiasıyla Megaspeed'e suçlama yöneltildi	AA	https://www.aa.com.tr/tr/dunya/singapurda-nvidia-ciplerinin-aktarilmasinda-rol-oynadigi-iddiasiyla-megaspeede-suclama-yoneltildi/4172909
-2026-12-28	Dünya	İran: Hürmüz Boğazı'nda mayına çarpan 3 petrol tankerinde patlama meydana geldi	AA	https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4172894
-2026-12-28	Dünya	Rapor: ABD'nin silah stoklarını Çin'le olası savaşa yetecek seviyeye çıkarması 5-10 yılı bulabilir	AA	https://www.aa.com.tr/tr/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir/4172891
-2026-12-28	Dünya	ABD'de Sih tapınağında düzenlenen silahlı saldırıda 6 kişi yaralandı	AA	https://www.aa.com.tr/tr/dunya/abdde-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi/4172873
-2026-12-28	Dünya	Trump, ABD'den Somali'ye para transferlerini yasaklamaya hazırlanıyor	AA	https://www.aa.com.tr/tr/dunya/trump-abdden-somaliye-para-transferlerini-yasaklamaya-hazirlaniyor/4172867
-2026-12-28	Spor	NBA'de Rockets, Alperen Şengün'ün 36 sayı attığı maçta Thunder'a yenildi	AA	https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-36-sayi-attigi-macta-thundera-yenildi/4172910
-2026-12-28	Spor	Bahçeşehir Koleji, BKT Avrupa Kupası'nda PAOK'a konuk olacak	AA	https://www.aa.com.tr/tr/spor/bahcesehir-koleji-bkt-avrupa-kupasinda-paoka-konuk-olacak/4172892
-2026-12-28	Spor	Fenerbahçe Tarfin, Basketbol Avrupa Ligi'nde yarın Panathinaikos'u ağırlayacak	AA	https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-basketbol-avrupa-liginde-yarin-panathinaikosu-agirlayacak/4172889
-2026-12-28	Spor	Milli sporcu Eray Kılıç, Türk satranççıların gelişimi için şampiyonayı çok önemli buluyor	AA	https://www.aa.com.tr/tr/spor/milli-sporcu-eray-kilic-turk-satranccilarin-gelisimi-icin-sampiyonayi-cok-onemli-buluyor/4172814
-2026-12-28	Spor	Milli basketbolcu Ömer Kutluay, El Clasico tarihinin en genç 3. oyuncusu oldu	AA	https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-oldu/4172798
-2026-12-27	Spor	2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün tamamlandı	AA	https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724
+2026-12-28	Ekonomi	Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor	AA	https://www.aa.com.tr/tr/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor/4173168
+2026-12-28	Ekonomi	SPK, fon tasfiyesine ilişkin bilgilendirme yaptı	AA	https://www.aa.com.tr/tr/ekonomi/spk-fon-tasfiyesine-iliskin-bilgilendirme-yapti/4173131
+2026-12-28	Ekonomi	Türkiye Seyahat Acentaları Birliği Başkanı Bağlıkaya: Rakiplerimizle rekabet edebilecek güçteyiz	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-seyahat-acentalari-birligi-baskani-baglikaya-rakiplerimizle-rekabet-edebilecek-gucteyiz/4173110
+2026-12-28	Ekonomi	Türkiye, dondurulmuş gıdada 500 milyon dolar ihracat potansiyeline sahip	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-dondurulmus-gidada-500-milyon-dolar-ihracat-potansiyeline-sahip/4173078
+2026-12-28	Ekonomi	Kuveyt Türk Genel Müdürü Uyan, 2027'de finansman maliyetlerinin gerilemesini öngörüyor	AA	https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055
+2026-12-28	Ekonomi	Faizsiz evlilik kredisinden 260 bine yakın genç yararlandı	AA	https://www.aa.com.tr/tr/ekonomi/faizsiz-evlilik-kredisinden-260-bine-yakin-genc-yararlandi/4173049
+2026-12-28	Dünya	Belçika'da cezaevi çalışanları kronikleşen sorunlar nedeniyle iki günlük greve başladı	AA	https://www.aa.com.tr/tr/dunya/belcikada-cezaevi-calisanlari-kroniklesen-sorunlar-nedeniyle-iki-gunluk-greve-basladi/4173073
+2026-12-28	Dünya	Katar'da 2026 yılı İran'ın saldırıları, Hürmüz Boğazı krizi ve arabuluculuk girişimleriyle geçti	AA	https://www.aa.com.tr/tr/dunya/katarda-2026-yili-iranin-saldirilari-hurmuz-bogazi-krizi-ve-arabuluculuk-girisimleriyle-gecti/4173054
+2026-12-28	Dünya	Iraklı analistlere göre Irak-Türkiye anlaşmaları Kalkınma Yolu Projesi'ni ekonomik ortaklığın merkezine taşıyor	AA	https://www.aa.com.tr/tr/dunya/irakli-analistlere-gore-irak-turkiye-anlasmalari-kalkinma-yolu-projesini-ekonomik-ortakligin-merkezine-tasiyor/4173036
+2026-12-28	Dünya	Avrupa'da siber saldırılar son çeyrekte yüzde 207 arttı	AA	https://www.aa.com.tr/tr/dunya/avrupada-siber-saldirilar-son-ceyrekte-yuzde-207-artti/4173035
+2026-12-28	Dünya	İdama mahkum edilen eski Bangladeş Başbakanı Hasina'dan ülkesine dönme kararı	AA	https://www.aa.com.tr/tr/dunya/idama-mahkum-edilen-eski-banglades-basbakani-hasinadan-ulkesine-donme-karari/4173028
+2026-12-28	Dünya	Popüler kültürün kıtaları aşan yeni yeşil içeceği: Matcha imparatorluğu	AA	https://www.aa.com.tr/tr/dunya/populer-kulturun-kitalari-asan-yeni-yesil-icecegi-matcha-imparatorlugu/4173021
+2026-12-28	Spor	Feyzullah Aktürk güreşin her dalında iddialı	AA	https://www.aa.com.tr/tr/spor/feyzullah-akturk-guresin-her-dalinda-iddiali/4173142
+2026-12-28	Spor	Basketbol Avrupa Ligi'nde 20. hafta heyecanı yarın başlayacak	AA	https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-20-hafta-heyecani-yarin-baslayacak/4173128
+2026-12-28	Spor	Türkiye Cimnastik Federasyonu pilates soruları için çağrı merkezi kurmayı planlıyor	AA	https://www.aa.com.tr/tr/spor/turkiye-cimnastik-federasyonu-pilates-sorulari-icin-cagri-merkezi-kurmayi-planliyor/4173119
+2026-12-28	Spor	İtalya'da elektrik kesintisi nedeniyle tatil edilen maçın son 25 saniyesi 2027'de oynanacak	AA	https://www.aa.com.tr/tr/spor/italyada-elektrik-kesintisi-nedeniyle-tatil-edilen-macin-son-25-saniyesi-2027de-oynanacak/4173096
+2026-12-28	Spor	Türk halteri, 2026'yı 120'si altın olmak üzere 307 madalyayla tamamladı	AA	https://www.aa.com.tr/tr/spor/turk-halteri-2026yi-120si-altin-olmak-uzere-307-madalyayla-tamamladi/4173079
+2026-12-28	Spor	Trabzonspor'da ilk bölümün en golcüsü Muhammed Salah oldu	AA	https://www.aa.com.tr/tr/spor/trabzonsporda-ilk-bolumun-en-golcusu-muhammed-salah-oldu/4173059
 ```
