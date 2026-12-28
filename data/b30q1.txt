@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: AEFES, AKBNK, ASELS, ASTOR, BIMAS, EKGYO, ENKAI, EREGL, FROTO, GARAN
-timestamp: 2026-12-28T06:16:58.772591
+timestamp: 2026-12-28T06:32:16.569585
 source: yfinance
 successful_count: 10
 failed_count: 0
