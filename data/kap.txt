@@ -1,9 +1,10 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-28 16:04 Istanbul
+updated: 2026-12-28 16:19 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-28	RTALB	Özel durum	Olağan Dışı Fiyat ve Miktar Hareketleri Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1717976
 2026-12-28	OZYSR	Yeni iş	Amerika Birleşik Devletleri ("ABD") Pazarındaki Ticari Faaliyetlerimiz, 2027 Yılı Sipariş Beklentilerimiz ve Stratejik Yatırım Planlarımız Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1717918
 2026-12-28	ANGEN	Özel durum	Olağan Dışı Fiyat ve Miktar Hareketleri Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1717913
 2026-12-28	ATAKP	Finansal	Kredi Derecelendirme Notu	KAP	https://www.kap.org.tr/tr/Bildirim/1717900
@@ -163,5 +164,4 @@ date	code	type	summary	source	url
 2026-12-24	ISSEN	Birleşme	SPK Onaylı Duyuru Metni	KAP	https://www.kap.org.tr/tr/Bildirim/1716875
 2026-12-24	BAKAB	Finansal	Kredi Derecelendirme Notu	KAP	https://www.kap.org.tr/tr/Bildirim/1716866
 2026-12-24	ENDAE	Yönetim	Görev Değişikliği ve Atama Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1716864
-2026-12-24	BVSAN	Özel durum	İzmir Şubesinin Kapatılması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1716863
 ```

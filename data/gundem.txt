@@ -1,31 +1,31 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-28 14:58 Istanbul
+updated: 2026-12-28 16:21 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
+2026-12-28	Politika	Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü	NTV	https://www.ntv.com.tr/turkiye/esenyurtta-16-katli-bina-yikim-sirasinda-coktu-yol-trafige-kapatildi-1757648
+2026-12-28	Politika	Özgür Özel sandığı işaret etti... İktidara 'yetki' tepkisi: 'Bir kabus ortamının içindeyiz'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-sandigi-isaret-etti-iktidara-yetki-tepkisi-bir-kabus-ortaminin-icindeyiz-2568709
+2026-12-28	Politika	YENİ Parti gündeme getirmişti: Hulusi Akar'dan 'Muhammed Yarız' iddiasına yanıt	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yeni-parti-gundeme-getirmisti-hulusi-akar-dan-muhammed-yariz-iddiasina-yanit-2568707
+2026-12-28	Politika	TÜRGEV'in "Tanıklığın Dili: Gazze ve Okuryazarlık" programı tamamlandı	NTV	https://www.ntv.com.tr/turkiye/turgevin-tanikligin-dili-gazze-ve-okuryazarlik-programi-tamamlandi-1757644
+2026-12-28	Politika	Fatih Erbakan'dan 'emekli aylığı' çıkışı: Rakam verdi	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/fatih-erbakan-dan-emekli-ayligi-cikisi-rakam-verdi-2568681
 2026-12-28	Politika	Datça açıklarında 4,8 büyüklüğünde deprem	NTV	https://www.ntv.com.tr/turkiye/datca-aciklarinda-48-buyuklugunde-deprem-1757638
-2026-12-28	Politika	Özgür Özel'den iktidara 'Küba' çağrısı: Trump'ı memnun etme kaygısından sıyrılın, tarihin doğru tarafında durun'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-den-iktidara-kuba-cagrisi-trump-i-memnun-etme-kaygisindan-siyrilin-tarihin-dogru-tarafinda-durun-2568673
-2026-12-28	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 28 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-28-aralik-2026-1757541
-2026-12-28	Politika	Küba Devlet Başkanı Canel'den saldırı sonrası ilk açıklama: 'ABD'nin saldırısı hainlik, tam savaş hazırlığındayız'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/kuba-devlet-baskani-canel-den-saldiri-sonrasi-ilk-aciklama-abd-nin-saldirisi-hainlik-tam-savas-hazirligindayiz-2568669
-2026-12-28	Politika	Cumhurbaşkanı Erdoğan: Sağlık hizmetlerinde devrim yaptık	NTV	https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-insan-merkezli-siyaset-yapiyoruz-1757622
-2026-12-28	Politika	Sol ve sosyalist partilerden 'Küba' tepkileri: Eylem çağrıları yapıldı	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/sol-ve-sosyalist-partilerden-kuba-tepkileri-eylem-cagrilari-yapildi-2568657
+2026-12-28	Ekonomi	Bakan Işıkhan: İş sağlığı ve güvenliğinin bir yükümlülükten öte bir yaşam kültürü haline gelmesini istiyoruz	AA	https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579
+2026-12-28	Ekonomi	THY'den KKTC seferlerinde avantajlı bilet kampanyası	AA	https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548
+2026-12-28	Ekonomi	Lojistik sektörü "Dijital Dönüşüm Programı"nı değerlendirdi	AA	https://www.aa.com.tr/tr/ekonomi/lojistik-sektoru-dijital-donusum-programini-degerlendirdi/4173501
 2026-12-28	Ekonomi	Akkuyu NGS'de üretilecek ilk elektriğin 4 ay içinde şebekeye verilmesi planlanıyor	AA	https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241
 2026-12-28	Ekonomi	Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor	AA	https://www.aa.com.tr/tr/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor/4173168
 2026-12-28	Ekonomi	SPK, fon tasfiyesine ilişkin bilgilendirme yaptı	AA	https://www.aa.com.tr/tr/ekonomi/spk-fon-tasfiyesine-iliskin-bilgilendirme-yapti/4173131
-2026-12-28	Ekonomi	Türkiye Seyahat Acentaları Birliği Başkanı Bağlıkaya: Rakiplerimizle rekabet edebilecek güçteyiz	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-seyahat-acentalari-birligi-baskani-baglikaya-rakiplerimizle-rekabet-edebilecek-gucteyiz/4173110
-2026-12-28	Ekonomi	Türkiye, dondurulmuş gıdada 500 milyon dolar ihracat potansiyeline sahip	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-dondurulmus-gidada-500-milyon-dolar-ihracat-potansiyeline-sahip/4173078
-2026-12-28	Ekonomi	Kuveyt Türk Genel Müdürü Uyan, 2027'de finansman maliyetlerinin gerilemesini öngörüyor	AA	https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055
-2026-12-28	Dünya	Sudan ile Etiyopya arasındaki gerilimin arka planı: Sınır anlaşmazlıkları, Nil suları ve bölgesel dengeler	AA	https://www.aa.com.tr/tr/dunya/sudan-ile-etiyopya-arasindaki-gerilimin-arka-plani-sinir-anlasmazliklari-nil-sulari-ve-bolgesel-dengeler/4173432
-2026-12-28	Dünya	İsrail Cumhurbaşkanı Herzog, Netanyahu'yu davalarına ilişkin süreci geciktirmekle suçladı	AA	https://www.aa.com.tr/tr/dunya/israil-cumhurbaskani-herzog-netanyahuyu-davalarina-iliskin-sureci-geciktirmekle-sucladi/4173417
-2026-12-28	Dünya	Körfez ülkeleri İran savaşıyla 2026'da 7 binden fazla füze ve İHA saldırısına maruz kaldı	AA	https://www.aa.com.tr/tr/dunya/korfez-ulkeleri-iran-savasiyla-2026da-7-binden-fazla-fuze-ve-iha-saldirisina-maruz-kaldi/4173363
-2026-12-28	Dünya	Almanya'da çöken 4 katlı binanın enkazında mahsur kalanlar için arama kurtarma çalışması sürüyor	AA	https://www.aa.com.tr/tr/dunya/almanyada-coken-4-katli-binanin-enkazinda-mahsur-kalanlar-icin-arama-kurtarma-calismasi-suruyor/4173285
-2026-12-28	Dünya	Rusya, Avrupa'ya sattığı LNG'yi başka ülkelere yönlendirecek	AA	https://www.aa.com.tr/tr/dunya/rusya-avrupaya-sattigi-lngyi-baska-ulkelere-yonlendirecek/4173271
-2026-12-28	Dünya	Polonya: Rusya'nın hava sahamızı ihlal etmesi cevapsız kalmayacak	AA	https://www.aa.com.tr/tr/dunya/polonya-rusyanin-hava-sahamizi-ihlal-etmesi-cevapsiz-kalmayacak/4173270
+2026-12-28	Dünya	Belçika'da grip, Kovid-19 ve RSV'nin aynı dönemde yayılması sağlık sistemini zorluyor	AA	https://www.aa.com.tr/tr/dunya/belcikada-grip-kovid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor/4173598
+2026-12-28	Dünya	İsrail'in Ekim 2023'ten bu yana Gazze saldırılarında hayatını kaybeden Filistinlilerin sayısı 75 bine ulaştı	AA	https://www.aa.com.tr/tr/dunya/israilin-ekim-2023ten-bu-yana-gazze-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti/4173591
+2026-12-28	Dünya	Kongo Demokratik Cumhuriyeti'nde Ebola salgınında ölü sayısı 7 bini aştı	AA	https://www.aa.com.tr/tr/dunya/kongo-demokratik-cumhuriyetinde-ebola-salgininda-olu-sayisi-7-bini-asti/4173589
+2026-12-28	Dünya	ABD Başkanı Trump, misilleme olmaması durumunda Küba'ya ilave saldırı planlanmadığını belirtti	AA	https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti/4173575
+2026-12-28	Dünya	İsrail'in 2027 bütçesinin 4'te birini orduya ayırmayı planlaması vergi artışına işaret ediyor	AA	https://www.aa.com.tr/tr/dunya/israilin-2027-butcesinin-4te-birini-orduya-ayirmayi-planlamasi-vergi-artisina-isaret-ediyor/4173535
+2026-12-28	Dünya	İsrail, dış temsilciliklerine yabancı ülkelerdeki seçim kampanyalarına müdahale etmeme talimatı verdi	AA	https://www.aa.com.tr/tr/dunya/israil-dis-temsilciliklerine-yabanci-ulkelerdeki-secim-kampanyalarina-mudahale-etmeme-talimati-verdi/4173533
+2026-12-28	Spor	2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün başladı	AA	https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-basladi/4173556
 2026-12-28	Spor	Fenerbahçe'de Marco Asensio ve Ognjen Mimovic, Antalya kamp kadrosuna dahil edilmedi	AA	https://www.aa.com.tr/tr/spor/fenerbahcede-marco-asensio-ve-ognjen-mimovic-antalya-kamp-kadrosuna-dahil-edilmedi/4173373
 2026-12-28	Spor	Kocaelispor'da defans oyuncusu Uğur Kaan Yıldız'ın sözleşmesi uzatıldı	AA	https://www.aa.com.tr/tr/spor/kocaelisporda-defans-oyuncusu-ugur-kaan-yildizin-sozlesmesi-uzatildi/4173293
 2026-12-28	Spor	Feyzullah Aktürk güreşin her dalında iddialı	AA	https://www.aa.com.tr/tr/spor/feyzullah-akturk-guresin-her-dalinda-iddiali/4173142
 2026-12-28	Spor	Basketbol Avrupa Ligi'nde 20. hafta heyecanı yarın başlayacak	AA	https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-20-hafta-heyecani-yarin-baslayacak/4173128
 2026-12-28	Spor	Türkiye Cimnastik Federasyonu pilates soruları için çağrı merkezi kurmayı planlıyor	AA	https://www.aa.com.tr/tr/spor/turkiye-cimnastik-federasyonu-pilates-sorulari-icin-cagri-merkezi-kurmayi-planliyor/4173119
-2026-12-28	Spor	İtalya'da elektrik kesintisi nedeniyle tatil edilen maçın son 25 saniyesi 2027'de oynanacak	AA	https://www.aa.com.tr/tr/spor/italyada-elektrik-kesintisi-nedeniyle-tatil-edilen-macin-son-25-saniyesi-2027de-oynanacak/4173096
 ```

@@ -1,10 +1,11 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 16:03 Istanbul
+updated: 2026-12-28 16:18 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 16:10	RTALB	RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.	Olağan Dışı Fiyat ve Miktar Hareketleri	Olağan Dışı Fiyat ve Miktar Hareketleri Hakkında	Özel durum	ODA	-				1717976
 2026-12-28 15:52	TBY,TEBYT	TEB YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	30-31 Aralık 2026 Tarihlerinde İşlem Sıralarının Geçici Olarak Kapatılması	Özel durum	ODA	-			1	1717919
 2026-12-28 15:51	OZYSR	ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.	Özel Durum Açıklaması	Amerika Birleşik Devletleri ("ABD") Pazarındaki Ticari Faaliyetlerimiz, 2027 Yılı Sipariş Beklentilerimiz ve Stratejik Yatırım Planlarımız Hakkında	Özel durum	ODA	-				1717918
 2026-12-28 15:50	ANGEN	ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.	Olağan Dışı Fiyat ve Miktar Hareketleri	Olağan Dışı Fiyat ve Miktar Hareketleri Hk.	Özel durum	ODA	-				1717913
@@ -952,5 +953,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 16:04	BLKOM	BİLKOM BİLİŞİM HİZMETLERİ A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFBLKMA2625 ISIN Kodlu Kodlu Tahvilin 2. Kupon ve İtfa Ödemesi	Özel durum	STT	-				1715119
 2026-12-22 15:43	HAYVK	HAYAT VARLIK KİRALAMA A.Ş.	Tertip İhraç Belgesi	Tertip İhraç Belgeleri Hk.	Diğer	ODA	-			2	1715072
 2026-12-22 15:35	OZYSR	ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.	Özel Durum Açıklaması	Şirketimizin Potansiyel Stratejik İşbirliği Görüşmelerinin Sonuçlanması	Özel durum	ODA	-				1715046
-2026-12-22 15:00	MIATK	MİA TEKNOLOJİ A.Ş.	Özel Durum Açıklaması	MİA Teknoloji ile Bareq Information Technology Arasında Suudi Arabistan ve Bölgesel Pazarlarda Stratejik İş Birliği Mutabakat Zaptı İmzalanması Hak.	Özel durum	ODA	-				1714999
 ```
