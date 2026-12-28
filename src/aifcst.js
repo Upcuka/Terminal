@@ -116,11 +116,11 @@
 @media(max-width:1180px){#ai-main .kv{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .ai-warn{background:#231806;border:1px solid #664a12;color:#f5c56b;padding:5px 8px;font-size:10.5px;margin-top:4px;line-height:1.45}
 #ai-main .tt-chart{min-height:0}
-#ai-main .tt-tip{max-width:260px;line-height:1.45;box-shadow:0 4px 14px rgba(0,0,0,0.75)}
-.ai-tip-r{display:flex;justify-content:space-between;gap:14px}
+#ai-main .tt-tip{max-width:280px;line-height:1.45;box-shadow:0 4px 14px rgba(0,0,0,0.75);white-space:normal}
+.ai-tip-r{display:flex;justify-content:space-between;gap:14px;white-space:nowrap}
 .ai-tip-r span.k{color:var(--mu)}
 .ai-tip-sep{border-top:1px solid #2a2a2a;margin:3px 0}
-.ai-tip-sub{color:var(--mu);font-size:9.5px;margin-top:2px}
+.ai-tip-sub{color:var(--mu);font-size:9.5px;margin-top:2px;white-space:normal}
 `;
 
   function secTier(sec) {
@@ -128,8 +128,18 @@
     return r ? r.tier : 'med';
   }
   function tierBadge(sec) {
-    const t = TIER[secTier(sec)] || TIER.med;
-    return `<span class="ai-badge ${t.cls}">${t.lbl}</span>`;
+    const r = S.d && S.d.sector_reliability && S.d.sector_reliability[sec];
+    const t = TIER[r ? r.tier : 'med'] || TIER.med;
+    let tipTxt = `Güven (Gün Sonu): ${t.lbl}`;
+    if (r) {
+      const n1d = r.n_live_1d || 0, n1m = r.n_live_1m || 0;
+      tipTxt += ` · PB ${sgp(r.pb_skill_1m, 1)}%`;
+      tipTxt += (r.n_live > 0)
+        ? ` · Canlı: ${n1d} (1G) + ${n1m} (1A) · Ağırlık %${nf((r.w_live || 0) * 100, 0)}`
+        : ' · Canlı: 0 (v2 başlangıç)';
+      if (r.updated_date) tipTxt += ` · ${r.updated_date}`;
+    }
+    return `<span class="ai-badge ${t.cls}" title="${esc(tipTxt)}">${t.lbl}</span>`;
   }
   function consBadge(o) {
     if (!o) return '<span class="mu">—</span>';
@@ -368,7 +378,10 @@
           <div class="ai-tip-r"><span class="k">En yüksek</span><span class="${tone(d.best.exp)}">${esc(d.best.sym)} ${sg(d.best.exp, 2)}</span></div>
           <div class="ai-tip-r"><span class="k">En düşük</span><span class="${tone(d.worst.exp)}">${esc(d.worst.sym)} ${sg(d.worst.exp, 2)}</span></div>
           <div class="ai-tip-sep"></div>
-          <div class="ai-tip-r"><span class="k">1A Güven (v2)</span><b style="color:${ti.col}">${ti.lbl}${rel ? ' (PB ' + sgp(rel.pb_skill_1m, 1) + '%)' : ''}</b></div>
+          <div class="ai-tip-r"><span class="k">Güven (Gün Sonu)</span><b style="color:${ti.col}">${ti.lbl}${rel ? ' (PB ' + sgp(rel.pb_skill_1m, 1) + '%)' : ''}</b></div>
+          ${rel && rel.n_live > 0
+            ? `<div class="ai-tip-sub">Canlı OOS: ${rel.n_live_1d || 0} (1G) · ${rel.n_live_1m || 0} (1A) · Ağırlık %${nf((rel.w_live || 0) * 100, 0)}${isN(rel.live_pb) ? ' · Canlı PB ' + sgp(rel.live_pb, 1) + '%' : ''}</div>`
+            : `<div class="ai-tip-sub">Gün sonu oto-güncelleme · 0 canlı vade (v2 baz)${rel && rel.updated_date ? ' · ' + esc(rel.updated_date) : ''}</div>`}
           <div class="ai-tip-sub">${S.sec === d.sec ? 'Filtreyi kaldırmak için tıklayın' : 'Bu sektörü filtrelemek için tıklayın'}</div>`);
         placeTip(tip, el, px, py, 12);
       })
@@ -682,7 +695,7 @@
       </div></div>
       <details class="nt" style="margin-top:4px"><summary>Yöntem, Doğrulama &amp; Sınırlamalar</summary><p class="note">
         <b>Sıkı Nedensellik:</b> ABD kapanışlı seriler (<code>TUR</code>, <code>SPY</code>, <code>EEM</code>, <code>VIX</code>, <code>TNX</code>, <code>HYG</code>, <code>EMB</code>) BIST 18:00 kapanışı sonrası kesinleştiği için +1 BIST iş günü kaydırılır. Repo makro verilerine yayın gecikmesi uygulanır (<code>eq_flow</code>/<code>cr_loans</code> +7g, <code>drv_card</code> +14g, EVDS aylık +35g). <code>fa_bist.txt</code> yalnızca evren seçimi (<code>in100</code>, sektör, piyasa değeri) için kullanılır; statik rasyolar özellik olarak girmez.<br>
-        <b>Kalibrasyon &amp; Modeller:</b> Google TimesFM 3.0, Amazon Chronos-2 ve Amazon Chronos-3-Base (<code>clip_nonnegative=False</code> getiri modlarında) sıralı ve düşük RAM ile çalışır. <code>LightGBM Quantile v2</code> yalnızca 1S ve 1G'ye dahildir; 1A ufkunda aşırı öğrenme (-13% ila -22% PB) nedeniyle çıkarılmıştır. Belirsizlik bantları <b>Damped Asymmetric ACI</b> (1S'de gün içi/gece ayrı <b>Regime Damped ACI</b>) ile kalibre edilir.<br>
+        <b>Kalibrasyon &amp; Modeller:</b> Google TimesFM 3.0, Amazon Chronos-2 ve Amazon Chronos-3-Base (<code>clip_nonnegative=False</code> getiri modlarında) sıralı ve düşük RAM ile çalışır. <code>LightGBM Quantile v2</code> yalnızca 1S ve 1G'ye dahildir; 1A ufkunda aşırı öğrenme (-13% ila -22% PB) nedeniyle çıkarılmıştır. Belirsizlik bantları <b>Damped Asymmetric ACI</b> (1S'de gün içi/gece ayrı <b>Regime Damped ACI</b>) ile kalibre edilir. Sektör <b>Güven</b> rozetleri (Yüksek/Orta/Düşük) her gün sonu koşusunda v2 başlangıç skoru ile canlı 1A (w=1,0) ve 1G (w=0,35) performanslarının <b>Empirical Bayes</b> harmanlamasıyla otomatik güncellenir.<br>
         <b>İşlem Maliyeti &amp; LoRA Bulgusu:</b> 10 bps gidiş-dönüş maliyet dahil edildiğinde 1S tahminleri tek başına gün içi trade için maliyet üstü değildir. TimesFM 3.0 için hisse başı sıfırdan LoRA çalışmamıştır (val Δ=0); kovaryatlı Zero-Shot (+4,33% PB), tek değişkenli LoRA'nın (+1,86%) 2,3 katıdır. Yatırım tavsiyesi değildir.
       </p></details>`;
 

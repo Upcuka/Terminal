@@ -137,8 +137,8 @@ BENCHMARK_V2 = {
     "lora_note": "TimesFM 3.0 LoRA: Hisse başı sıfırdan eğitim çalışmıyor (val Δ=0). 1S Global BIST LoRA +0.06 pp iyileşme verdi; kovaryatlı Zero-Shot (+4.33%) tek değişkenli LoRA'nın (+1.86%) 2,3 katı.",
 }
 
-# Verified v2 1M sector reliability (Ens_3TSFM + DampedACI)
-SECTOR_RELIABILITY = {
+# Verified v2 1M sector reliability priors (blended daily with live OOS scores via Empirical Bayes)
+SECTOR_RELIABILITY_PRIOR = {
     "Finans": {"tier": "high", "pb_skill_1m": 8.24, "hit_1m": 57.5, "n_stocks": 13},
     "Ulaştırma": {"tier": "high", "pb_skill_1m": 3.89, "hit_1m": 68.8, "n_stocks": 4},
     "Endüstriyel hizmetler": {"tier": "med", "pb_skill_1m": 1.31, "hit_1m": 55.0, "n_stocks": 3},
@@ -149,6 +149,7 @@ SECTOR_RELIABILITY = {
     "Perakende": {"tier": "low", "pb_skill_1m": -5.83, "hit_1m": 50.0, "n_stocks": 3},
     "Dayanıklı tüketim": {"tier": "low", "pb_skill_1m": -7.66, "hit_1m": 38.3, "n_stocks": 3},
 }
+SECTOR_RELIABILITY = SECTOR_RELIABILITY_PRIOR
 
 
 # ----------------------------------------------------------------------
@@ -1050,7 +1051,7 @@ def load_hist(path: Path) -> dict:
     }
 
 
-def score_matured(hist: dict, daily_stocks: dict, hourly_stocks: Optional[dict], d_idx: pd.DatetimeIndex, h_idx: Optional[pd.DatetimeIndex]) -> None:
+def score_matured(hist: dict, daily_stocks: dict, hourly_stocks: Optional[dict], d_idx: pd.DatetimeIndex, h_idx: Optional[pd.DatetimeIndex], sec_map: Optional[Dict[str, str]] = None) -> None:
     d_last = d_idx.max().strftime("%Y-%m-%d")
     h_last = h_idx.max().strftime("%Y-%m-%d %H:%M") if h_idx is not None else None
 
@@ -1102,7 +1103,8 @@ def score_matured(hist: dict, daily_stocks: dict, hourly_stocks: Optional[dict],
             sig = float(rec.get("sig") or (0.02 * math.sqrt(21.0 if hk == "1m" else 1.0)))
             pb_naive = float((pinball_loss(y, -sig * Z80, 0.1) + pinball_loss(y, 0.0, 0.5) + pinball_loss(y, sig * Z80, 0.9)) / 3.0)
             hist["scores"].setdefault(hk, []).append({
-                "d": td, "s": sym, "pb": _sf(pb_ens, 6), "pb_n": _sf(pb_naive, 6),
+                "d": td, "s": sym, "sec": (sec_map.get(sym, "Diğer") if sec_map else "Diğer"),
+                "pb": _sf(pb_ens, 6), "pb_n": _sf(pb_naive, 6),
                 "pb_m": pb_m, "cov": cov, "hit": hit, "ae": _sf(abs(y - r50), 6), "ae_n": _sf(abs(y), 6),
             })
             lo_s = max(r50 - r10, 1e-5)
@@ -1166,6 +1168,88 @@ def compute_weights(hist: dict, hk: str, active_models: List[str]) -> Dict[str, 
     base = {m: DEFAULT_WEIGHTS[hk].get(m, 0.25) for m in active_models}
     tot = sum(base.values()) or 1.0
     return {m: round(v / tot, 4) for m, v in base.items()}
+
+
+def compute_sector_reliability(hist: dict, sec_map: Dict[str, str], s_daily: List[str], asof_daily: str) -> dict:
+    """Empirical Bayes end-of-day sector reliability blending v2 prior with matured live 1M (w=1.0) & 1D (w=0.35) scores."""
+    all_secs = sorted(set(SECTOR_RELIABILITY_PRIOR.keys()) | {sec_map.get(s, "Diğer") for s in s_daily})
+    sc_1m = hist.get("scores", {}).get("1m", [])
+    sc_1d = hist.get("scores", {}).get("1d", [])
+    default_prior = SECTOR_RELIABILITY_PRIOR["Diğer"]
+    out = {}
+
+    for sec in all_secs:
+        n_stocks = sum(1 for s in s_daily if sec_map.get(s, "Diğer") == sec)
+        in_prior = sec in SECTOR_RELIABILITY_PRIOR
+        prior = SECTOR_RELIABILITY_PRIOR[sec] if in_prior else default_prior
+        prior_pb = float(prior["pb_skill_1m"])
+        prior_hit = float(prior["hit_1m"])
+        n0 = 60.0 if in_prior else 25.0
+
+        pb_m_sum = 0.0
+        pb_n_sum = 0.0
+        hit_w_sum = 0.0
+        hit_sum = 0.0
+        n_live_1m = 0
+        n_live_1d = 0
+
+        for x in sc_1m:
+            xsec = x.get("sec") or sec_map.get(x.get("s"), "Diğer")
+            if xsec != sec or x.get("pb") is None or x.get("pb_n") is None:
+                continue
+            pb_m_sum += 1.0 * float(x["pb"])
+            pb_n_sum += 1.0 * float(x["pb_n"])
+            if x.get("hit") is not None:
+                hit_w_sum += 1.0
+                hit_sum += 1.0 * float(x["hit"])
+            n_live_1m += 1
+
+        for x in sc_1d:
+            xsec = x.get("sec") or sec_map.get(x.get("s"), "Diğer")
+            if xsec != sec or x.get("pb") is None or x.get("pb_n") is None:
+                continue
+            pb_m_sum += 0.35 * float(x["pb"])
+            pb_n_sum += 0.35 * float(x["pb_n"])
+            if x.get("hit") is not None:
+                hit_w_sum += 0.35
+                hit_sum += 0.35 * float(x["hit"])
+            n_live_1d += 1
+
+        n_live = n_live_1m + n_live_1d
+        n_eff = n_live_1m + 0.35 * n_live_1d
+
+        if n_eff > 0.0:
+            live_pb = float(np.clip((1.0 - pb_m_sum / max(pb_n_sum, 1e-8)) * 100.0, -25.0, 25.0))
+            live_hit = float((hit_sum / hit_w_sum) * 100.0) if hit_w_sum > 0.0 else prior_hit
+            w_live = float(n_eff / (n_eff + n0))
+            blended_pb = (1.0 - w_live) * prior_pb + w_live * live_pb
+            blended_hit = (1.0 - w_live) * prior_hit + w_live * live_hit
+        else:
+            live_pb = None
+            live_hit = None
+            w_live = 0.0
+            blended_pb = prior_pb
+            blended_hit = prior_hit
+
+        tier = "high" if blended_pb >= 2.5 else ("low" if blended_pb <= -3.0 else "med")
+        source = "v2_prior" if n_eff == 0.0 else ("live" if w_live >= 0.70 else "blended")
+
+        out[sec] = {
+            "tier": tier,
+            "pb_skill_1m": _sf(blended_pb, 2),
+            "hit_1m": _sf(blended_hit, 1),
+            "prior_pb": _sf(prior_pb, 2),
+            "live_pb": _sf(live_pb, 2) if live_pb is not None else None,
+            "live_hit": _sf(live_hit, 1) if live_hit is not None else None,
+            "n_stocks": int(n_stocks or prior.get("n_stocks", 0)),
+            "n_live": int(n_live),
+            "n_live_1d": int(n_live_1d),
+            "n_live_1m": int(n_live_1m),
+            "w_live": _sf(w_live, 3),
+            "source": source,
+            "updated_date": asof_daily,
+        }
+    return out
 
 
 def summarize_live_score(hist: dict) -> dict:
@@ -1309,7 +1393,7 @@ def main():
             req_h.discard("1h")
 
     # Score any previously saved snapshots that have now matured
-    score_matured(hist, daily_stocks, hourly_stocks, d_idx, h_idx)
+    score_matured(hist, daily_stocks, hourly_stocks, d_idx, h_idx, sec_map=sec_map)
 
     # Build specs per model family
     pf_1d = _future_daily_pf(d_last, 1) if "1d" in req_h else None
@@ -1458,6 +1542,12 @@ def main():
                 "scored": False, "preds": snap_preds,
             })
 
+    # Update sector reliability ONLY on end-of-day runs (1d/1m), keeping hourly runs stable
+    if "1d" in req_h or "1m" in req_h or not existing.get("sector_reliability"):
+        sector_rel_out = compute_sector_reliability(hist, sec_map, s_daily, d_last.strftime("%Y-%m-%d"))
+    else:
+        sector_rel_out = existing["sector_reliability"]
+
     # Build final payload
     out_payload = {
         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -1481,7 +1571,7 @@ def main():
         "live_score": summarize_live_score(hist),
         "weights": weights_out,
         "aci": aci_out,
-        "sector_reliability": SECTOR_RELIABILITY,
+        "sector_reliability": sector_rel_out,
         "stocks": stocks_out,
         "warnings": warn_list[-20:],
     }
