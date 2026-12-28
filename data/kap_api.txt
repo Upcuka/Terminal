@@ -1,10 +1,20 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 11:02 Istanbul
+updated: 2026-12-28 12:03 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 11:55	ATLAS	ATLAS MENKUL KIYMETLER YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	51 Haftalık Rapor	Diğer	ODA	2026 51. Hafta				1717698
+2026-12-28 11:53	MTRYO	METRO YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	Haftalık Rapor	Diğer	ODA	2026 51. Hafta				1717696
+2026-12-28 11:53	DAGI	DAGİ GİYİM SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	Aralık 2026 Dönemi Mağaza Sayısı Hakkında	Özel durum	ODA	-				1717695
+2026-12-28 11:43	OYAYO	OYAK YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	Özel durum	ODA	-			2	1717691
+2026-12-28 11:25	MSY,MSYBN	MİSYON YATIRIM BANKASI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1717680
+2026-12-28 11:23	SAHAR	SAHA KURUMSAL YÖNETİM VE KREDİ DERECELENDİRME HİZMETLERİ A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim Derecelendirme Not Bildirimi	Özel durum	ODA	-			1	1717679
+2026-12-28 11:19	DNFIN	DENİZ FİNANSAL KİRALAMA A.Ş.	Şirket Merkezi Değişikliği	DENİZ FİNANSAL KİRALAMA A.Ş. ADRES DEĞİŞİKLİĞİ	Özel durum	ODA	-				1717676
+2026-12-28 11:09	KORTS	KORTEKS MENSUCAT SANAYİ VE TİCARET A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRSKORT82712 ISIN kodlu Korteks ihracının 5. kupon ödeme dönemine ilişkin açıklama	Özel durum	STT	-				1717664
+2026-12-28 11:07	MSY,MSYBN	MİSYON YATIRIM BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFMSYNA2610 itfa ödemesi	Özel durum	STT	-				1717663
+2026-12-28 11:05	VAKVK	VAKIF VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDVVRK13017 ISIN Kodlu Yurtiçi Kira Sertifikası İhracının Satışının Tamamlanması	Özel durum	STT	-				1717662
 2026-12-28 10:59	SNICA	SANİCA ISI SANAYİ A.Ş.	Özel Durum Açıklaması	Radyatör Ürünlerinin Yurtdışı Satışına İlişkin Sözleşme İmzalanması	Özel durum	ODA	-				1717659
 2026-12-28 10:49	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	LOGO Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirilen İşlemler 14.12.2026-25.12.2026	Diğer	ODA	-				1717652
 2026-12-28 10:49	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	ORGE Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirilen İşlemler 14.12.2026-25.12.2026	Diğer	ODA	-				1717651
@@ -941,12 +951,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 11:15	ODAS	ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Kurumsal Yönetim Bilgi Formu Güncelleme	Diğer	ODA	-				1714772
 2026-12-22 11:14	ODAS	ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-1	Kurumsal Yönetim Bilgi Formu Güncelleme	Diğer	ODA	-				1714770
 2026-12-22 11:14	ODAS	ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1714769
-2026-12-22 11:02	KCP	YAPI KREDİ PORTFÖY YÖNETİMİ A.Ş.	Pay Alım Satım Bildirimi	PAY ALIM / SATIM İŞLEMLERİNE İLİŞKİN ÖZEL DURUM AÇIKLAMASI	Özel durum	ODA	-				1714756
-2026-12-22 11:01	NURVK	NUROL VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDNVKAA2625 ISIN Kodlu Kira Sertifikasının İtfasının Gerçekleştirilmesi	Özel durum	STT	-				1714748
-2026-12-22 10:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714746
-2026-12-22 10:52	ZRY	ZİRAAT YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	ALTIN.S1 21.12.2026 Tarihli Alım Satım İşlemleri	Diğer	ODA	-			1	1714744
-2026-12-22 10:48	GRNYO	GARANTİ YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	Özel durum	ODA	-			2	1714742
-2026-12-22 10:38	CANTE	ÇAN2 TERMİK A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Kurumsal Yönetim Bilgi Formu Güncelleme	Diğer	ODA	-				1714735
-2026-12-22 10:37	CANTE	ÇAN2 TERMİK A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-1	Kurumsal Yönetim Bilgi Formu Güncelleme	Diğer	ODA	-				1714734
-2026-12-22 10:37	CANTE	ÇAN2 TERMİK A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1714733
 ```
