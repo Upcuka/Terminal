@@ -1,13 +1,13 @@
 ## metadata
 market: crypto_global
 symbols: BTC-USD, ETH-USD
-timestamp: 2026-12-28T08:02:42.801743
+timestamp: 2026-12-28T08:18:04.131730
 source: exchange
 successful_count: 2
 failed_count: 0
 ## data
 ```tsv
 symbol	pair	exchange	price	bid	ask
-BTC-USD	BTC-USD	coinbase	47935.38	47935.38	47935.39
-ETH-USD	ETH-USD	coinbase	1527.86	1527.86	1527.88
+BTC-USD	BTC-USD	coinbase	47961.07	47961.07	47961.08
+ETH-USD	ETH-USD	coinbase	1529.2	1529.38	1529.4
 ```
