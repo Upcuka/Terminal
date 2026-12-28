@@ -1,10 +1,25 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 15:02 Istanbul
+updated: 2026-12-28 16:03 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 15:52	TBY,TEBYT	TEB YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	30-31 Aralık 2026 Tarihlerinde İşlem Sıralarının Geçici Olarak Kapatılması	Özel durum	ODA	-			1	1717919
+2026-12-28 15:51	OZYSR	ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.	Özel Durum Açıklaması	Amerika Birleşik Devletleri ("ABD") Pazarındaki Ticari Faaliyetlerimiz, 2027 Yılı Sipariş Beklentilerimiz ve Stratejik Yatırım Planlarımız Hakkında	Özel durum	ODA	-				1717918
+2026-12-28 15:50	ANGEN	ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.	Olağan Dışı Fiyat ve Miktar Hareketleri	Olağan Dışı Fiyat ve Miktar Hareketleri Hk.	Özel durum	ODA	-				1717913
+2026-12-28 15:38	ATAKP	ATAKEY PATATES GIDA SANAYİ VE TİCARET A.Ş.	Kredi Derecelendirmesi	Kredi Derecelendirme Notu	Özel durum	ODA	-				1717900
+2026-12-28 15:27	TVB,VAKBN	TÜRKİYE VAKIFLAR BANKASI T.A.O.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	GMTN Programı Çerçevesinde Türkiye Dışında Sürdürülebilir Borçlanma Aracı İhracı SPK Onayı	Özel durum	STT	-				1717894
+2026-12-28 15:23	HALKI,HLY	HALK YATIRIM MENKUL DEĞERLER A.Ş.	Fiyat Tespit Raporuna İlişkin Analist Raporu (Halka Arza Aracılık Eden Kuruluş Tarafından Hazırlanan)	Empa Elektronik Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporuna İlişkin 2. Değerlendirme Raporu	Diğer	ODA	-			1	1717887
+2026-12-28 15:18	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-			1	1717876
+2026-12-28 15:17	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-				1717875
+2026-12-28 15:17	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-			1	1717873
+2026-12-28 15:16	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	İş Yatırım Sertifika ve Varant Alım Satım İşlemleri	Özel durum	ODA	-			1	1717870
+2026-12-28 15:11	EMVAR	EMLAK VARLIK KİRALAMA A.Ş.	Tertip İhraç Belgesi	Tertip İhraç Belgesi	Diğer	ODA	-			1	1717862
+2026-12-28 15:09	ALBRK,ALK	ALBARAKA TÜRK KATILIM BANKASI A.Ş.	Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim	Esas Sözleşme Değişikliğine İlişkin SPK Onayı Hk.	Özel durum	STT	-			2	1717857
+2026-12-28 15:06	TABGD	TAB GIDA SANAYİ VE TİCARET A.Ş.	Kredi Derecelendirmesi	JCR Kredi Derecelendirme Notu	Özel durum	ODA	-				1717851
+2026-12-28 15:05	VAKVK	VAKIF VARLIK KİRALAMA A.Ş.	Tertip İhraç Belgesi	Tertip İhraç Belgesi (Nitelikli, 1.5 Milyar TL, 3 Milyar TL, 3 Milyar TL, 2.5 Milyar TL, 2 Milyar TL, 3.5 Milyar TL, 1 Milyar TL, 1.250 Milyar TL)	Diğer	ODA	-			8	1717849
+2026-12-28 15:04	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME İPTAL BİLDİRİMİ	Özel durum	ODA	-			1	1717846
 2026-12-28 15:02	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME BİLDİRİMİ	Özel durum	ODA	-			1	1717840
 2026-12-28 15:01	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME BİLDİRİMİ	Özel durum	ODA	-			1	1717837
 2026-12-28 14:51	ISVEA	İSVEA SERAMİK VE BANYO ÜRÜNLERİ SANAYİ A.Ş.	Bağımsız Denetim Kuruluşunun Belirlenmesi	Bağımsız Denetim Kuruluşunun Genel Kurul Tarafından Onaylanması	Özel durum	ODA	-				1717830
@@ -938,12 +953,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 15:43	HAYVK	HAYAT VARLIK KİRALAMA A.Ş.	Tertip İhraç Belgesi	Tertip İhraç Belgeleri Hk.	Diğer	ODA	-			2	1715072
 2026-12-22 15:35	OZYSR	ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.	Özel Durum Açıklaması	Şirketimizin Potansiyel Stratejik İşbirliği Görüşmelerinin Sonuçlanması	Özel durum	ODA	-				1715046
 2026-12-22 15:00	MIATK	MİA TEKNOLOJİ A.Ş.	Özel Durum Açıklaması	MİA Teknoloji ile Bareq Information Technology Arasında Suudi Arabistan ve Bölgesel Pazarlarda Stratejik İş Birliği Mutabakat Zaptı İmzalanması Hak.	Özel durum	ODA	-				1714999
-2026-12-22 14:24	ZKBVR	ZKB VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDZKBVA2612 ISIN kodlu Yurtiçi Kira Sertifikalarının İtfa ve Getiri Ödeme İşlemlerinin Tamamlanması Hk	Özel durum	STT	-				1714974
-2026-12-22 14:04	EKOS	EKOS TEKNOLOJİ VE ELEKTRİK A.Ş.	Özel Durum Açıklaması	Uludağ Elektrik Dağıtım A.Ş. İhaleleri ile İlgili Güncelleme	Özel durum	ODA	-				1714969
-2026-12-22 13:54	OYAKC	OYAK ÇİMENTO FABRİKALARI A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	Olağanüstü Genel Kurul İşlemlerinin Tescili	Özel durum	STT	-			10	1714958
-2026-12-22 13:53	INVEO	INVEO YATIRIM HOLDİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Finansman Bono İhracı Hakkında	Özel durum	STT	-				1714956
-2026-12-22 13:45	DOFRB	DOF ROBOTİK SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	22.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1714945
-2026-12-22 13:44	INVEO	INVEO YATIRIM HOLDİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Finansman Bonosu İtfası Hakkında	Özel durum	STT	-				1714943
-2026-12-22 13:25	KARTN	KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	Olağanüstü Genel Kurul Tescili	Özel durum	STT	-			4	1714927
-2026-12-22 13:22	TUCLK	TUĞÇELİK ALÜMİNYUM VE METAL MAMÜLLERİ SANAYİ VE TİCARET A.Ş.	Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim	SPK Başvuru Sonucu	Özel durum	STT	-				1714925
 ```
