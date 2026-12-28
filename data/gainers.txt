@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-28T09:18:51.039122
+timestamp: 2026-12-28T10:17:06.394463
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,12 +11,12 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-AYGAZ	AYGAZ	253.25	5.08	530821	{}
-FENER	FENER	1.8	4.65	28960234	{}
-AKSA	AKSA	9.85	3.9	13944785	{}
-VESTL	VESTL	11.18	3.71	7049580	{}
-ZOREN	ZOREN	1.18	3.51	33112071	{}
-ASTOR	ASTOR	132	3.45	14532467	{}
-KCAER	KCAER	10.17	3.04	22194318	{}
+FENER	FENER	1.89	9.88	71954221	{}
+ASTOR	ASTOR	139.5	9.33	23632512	{}
+ZOREN	ZOREN	1.23	7.89	47795773	{}
+AKSA	AKSA	10.01	5.59	16573519	{}
+AYGAZ	AYGAZ	254.25	5.5	685737	{}
+VESTL	VESTL	11.36	5.38	9456809	{}
+ALTNY	ALTNY	12.08	3.25	13292730	{}
 ```
 total_count: 7

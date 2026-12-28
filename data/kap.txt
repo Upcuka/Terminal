@@ -1,9 +1,10 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-28 13:03 Istanbul
+updated: 2026-12-28 13:15 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-28	CWENE	Yeni iş	Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1717738
 2026-12-28	DAGI	Özel durum	Aralık 2026 Dönemi Mağaza Sayısı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1717695
 2026-12-28	OYAYO	Özel durum	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	KAP	https://www.kap.org.tr/tr/Bildirim/1717691
 2026-12-28	DNFIN	Yönetim	DENİZ FİNANSAL KİRALAMA A.Ş. ADRES DEĞİŞİKLİĞİ	KAP	https://www.kap.org.tr/tr/Bildirim/1717676
@@ -163,5 +164,4 @@ date	code	type	summary	source	url
 2026-12-24	KARSN	Yatırım	Yatırımcı İlişkileri Bölümü Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1716771
 2026-12-24	AFB	Halka arz	Özet Hk. (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1716768
 2026-12-24	YONGA	Özel durum	Yaygın ve Süreklilik Arz Eden İlişkili Taraf İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1716740
-2026-12-24	DERHL	Yatırım	Yatırımcı İlişkileri Yöneticisi Ataması İçin Ek Süre Talebi	KAP	https://www.kap.org.tr/tr/Bildirim/1716714
 ```

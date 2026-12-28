@@ -1,27 +1,27 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-28 12:18 Istanbul
+updated: 2026-12-28 13:17 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-28	Politika	Mersin'de uyuşturucu operasyonu. Bakan Gürlek: 903 ton arek cevizinde uyarıcı madde tespit edildi	NTV	https://www.ntv.com.tr/turkiye/mersinde-uyusturucu-operasyonu-bakan-gurlek-903-ton-arek-cevizinde-uyarici-madde-tespit-edildi-1757603
-2026-12-28	Politika	Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama	NTV	https://www.ntv.com.tr/turkiye/pendik-anadolu-lisesi-muduru-ismail-bayramin-olumunde-iki-tutuklama-1757601
+2026-12-28	Politika	Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı	NTV	https://www.ntv.com.tr/turkiye/siber-suc-operasyonunda-80-tutuklama-yatirim-ve-kapora-tuzagi-ortaya-cikarildi-1757619
 2026-12-28	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 28 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-28-aralik-2026-1757541
+2026-12-28	Politika	Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama	NTV	https://www.ntv.com.tr/turkiye/pendik-anadolu-lisesi-muduru-ismail-bayramin-olumunde-iki-tutuklama-1757601
+2026-12-28	Politika	YENİ Parti'den 'fon' raporu... Çok konuşulacak 'Hulusi Akar' iddiası: 'Pusula Holding Başkanı Muhammed Yarız'ın evine gittiniz mi?'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yeni-parti-den-fon-raporu-cok-konusulacak-hulusi-akar-iddiasi-pusula-holding-baskani-muhammed-yariz-in-evine-gittiniz-mi-2568644
+2026-12-28	Politika	Bahçeli'nin danışmanı Çiçek: 'Kendisi de çok iyi biliyor, Mansur Yavaş Cumhurbaşkanı adayı olamaz'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/bahceli-nin-danismani-cicek-kendisi-de-cok-iyi-biliyor-mansur-yavas-cumhurbaskani-adayi-olamaz-2568638
 2026-12-28	Politika	TKP, ABD'nin Küba'ya saldırı sonrası eylem çağrısı yaptı	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/tkp-abd-nin-kuba-ya-saldiri-sonrasi-eylem-cagrisi-yapti-2568614
-2026-12-28	Politika	Osman Kavala'dan yeni açıklama: 'İnsan hayatıyla oynamak bu kadar kolay olmamalı'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/osman-kavala-dan-yeni-aciklama-insan-hayatiyla-oynamak-bu-kadar-kolay-olmamali-2568596
-2026-12-28	Politika	'Yüksek fiyat' tepkilerine yanıt verdi: Bakan Uraloğlu'ndan 'İstanbul Havalimanı' açıklaması	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yuksek-fiyat-tepkilerine-yanit-verdi-bakan-uraloglu-ndan-istanbul-havalimani-aciklamasi-2568572
+2026-12-28	Ekonomi	Akkuyu NGS'de üretilecek elektriğin şebekeye verilmesi için geri sayım başladı	AA	https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-elektrigin-sebekeye-verilmesi-icin-geri-sayim-basladi/4173241
 2026-12-28	Ekonomi	Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor	AA	https://www.aa.com.tr/tr/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor/4173168
 2026-12-28	Ekonomi	SPK, fon tasfiyesine ilişkin bilgilendirme yaptı	AA	https://www.aa.com.tr/tr/ekonomi/spk-fon-tasfiyesine-iliskin-bilgilendirme-yapti/4173131
 2026-12-28	Ekonomi	Türkiye Seyahat Acentaları Birliği Başkanı Bağlıkaya: Rakiplerimizle rekabet edebilecek güçteyiz	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-seyahat-acentalari-birligi-baskani-baglikaya-rakiplerimizle-rekabet-edebilecek-gucteyiz/4173110
 2026-12-28	Ekonomi	Türkiye, dondurulmuş gıdada 500 milyon dolar ihracat potansiyeline sahip	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-dondurulmus-gidada-500-milyon-dolar-ihracat-potansiyeline-sahip/4173078
 2026-12-28	Ekonomi	Kuveyt Türk Genel Müdürü Uyan, 2027'de finansman maliyetlerinin gerilemesini öngörüyor	AA	https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055
-2026-12-28	Ekonomi	Faizsiz evlilik kredisinden 260 bine yakın genç yararlandı	AA	https://www.aa.com.tr/tr/ekonomi/faizsiz-evlilik-kredisinden-260-bine-yakin-genc-yararlandi/4173049
-2026-12-28	Dünya	Belçika'da cezaevi çalışanları kronikleşen sorunlar nedeniyle iki günlük greve başladı	AA	https://www.aa.com.tr/tr/dunya/belcikada-cezaevi-calisanlari-kroniklesen-sorunlar-nedeniyle-iki-gunluk-greve-basladi/4173073
-2026-12-28	Dünya	Katar'da 2026 yılı İran'ın saldırıları, Hürmüz Boğazı krizi ve arabuluculuk girişimleriyle geçti	AA	https://www.aa.com.tr/tr/dunya/katarda-2026-yili-iranin-saldirilari-hurmuz-bogazi-krizi-ve-arabuluculuk-girisimleriyle-gecti/4173054
-2026-12-28	Dünya	Iraklı analistlere göre Irak-Türkiye anlaşmaları Kalkınma Yolu Projesi'ni ekonomik ortaklığın merkezine taşıyor	AA	https://www.aa.com.tr/tr/dunya/irakli-analistlere-gore-irak-turkiye-anlasmalari-kalkinma-yolu-projesini-ekonomik-ortakligin-merkezine-tasiyor/4173036
-2026-12-28	Dünya	Avrupa'da siber saldırılar son çeyrekte yüzde 207 arttı	AA	https://www.aa.com.tr/tr/dunya/avrupada-siber-saldirilar-son-ceyrekte-yuzde-207-artti/4173035
-2026-12-28	Dünya	İdama mahkum edilen eski Bangladeş Başbakanı Hasina'dan ülkesine dönme kararı	AA	https://www.aa.com.tr/tr/dunya/idama-mahkum-edilen-eski-banglades-basbakani-hasinadan-ulkesine-donme-karari/4173028
-2026-12-28	Dünya	Popüler kültürün kıtaları aşan yeni yeşil içeceği: Matcha imparatorluğu	AA	https://www.aa.com.tr/tr/dunya/populer-kulturun-kitalari-asan-yeni-yesil-icecegi-matcha-imparatorlugu/4173021
+2026-12-28	Dünya	Rusya, Avrupa'ya sattığı LNG'yi başka ülkelere yönlendirecek	AA	https://www.aa.com.tr/tr/dunya/rusya-avrupaya-sattigi-lngyi-baska-ulkelere-yonlendirecek/4173271
+2026-12-28	Dünya	Polonya: Rusya'nın hava sahamızı ihlal etmesi cevapsız kalmayacak	AA	https://www.aa.com.tr/tr/dunya/polonya-rusyanin-hava-sahamizi-ihlal-etmesi-cevapsiz-kalmayacak/4173270
+2026-12-28	Dünya	Belçika'da dijital güvenlik ihlali nedeniyle üniversiteler geçici sistemler oluşturdu	AA	https://www.aa.com.tr/tr/dunya/belcikada-dijital-guvenlik-ihlali-nedeniyle-universiteler-gecici-sistemler-olusturdu/4173222
+2026-12-28	Dünya	İsrail'in Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti, 2 kişi yaralandı	AA	https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-2-kisi-yaralandi/4173211
+2026-12-28	Dünya	Bolivya'da El Nino bağlantılı sıcak hava dalgası nedeniyle 13 kişi hayatını kaybetti	AA	https://www.aa.com.tr/tr/dunya/bolivyada-el-nino-baglantili-sicak-hava-dalgasi-nedeniyle-13-kisi-hayatini-kaybetti/4173206
+2026-12-28	Dünya	Batı Şeria'da 52 Filistinliyi gözaltına alan İsrail ordusu, bir genç kızı "canlı kalkan" olarak kullandı	AA	https://www.aa.com.tr/tr/dunya/bati-seriada-52-filistinliyi-gozaltina-alan-israil-ordusu-bir-genc-kizi-canli-kalkan-olarak-kullandi/4173139
 2026-12-28	Spor	Feyzullah Aktürk güreşin her dalında iddialı	AA	https://www.aa.com.tr/tr/spor/feyzullah-akturk-guresin-her-dalinda-iddiali/4173142
 2026-12-28	Spor	Basketbol Avrupa Ligi'nde 20. hafta heyecanı yarın başlayacak	AA	https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-20-hafta-heyecani-yarin-baslayacak/4173128
 2026-12-28	Spor	Türkiye Cimnastik Federasyonu pilates soruları için çağrı merkezi kurmayı planlıyor	AA	https://www.aa.com.tr/tr/spor/turkiye-cimnastik-federasyonu-pilates-sorulari-icin-cagri-merkezi-kurmayi-planliyor/4173119
