@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ZL=F, ZM=F, KE=F, ZO=F, ZR=F, OJ=F, HE=F, GF=F
-timestamp: 2026-12-28T14:02:55.042387
+timestamp: 2026-12-28T14:17:33.867900
 source: yfinance
 successful_count: 8
 failed_count: 0
@@ -13,7 +13,7 @@ ZM=F	Soybean Meal Futures,Mar-2027	us	USD	338.9	17522	377.6	286.4	50172
 KE=F	KC HRW Wheat Futures,Mar-2027	us	USX	583	4692	836.75	508.25	27600
 ZO=F	Oat Futures,Mar-2027	us	USX	359	45	446.5	257	355
 ZR=F	Rough Rice Futures,Mar-2027	us	USD	19.955	23	20.08	9.33	862
-OJ=F	Orange Juice Mar 27	us	USX	124.9	186	240	112.15	988
+OJ=F	Orange Juice Mar 27	us	USX	124.45	197	240	112.15	988
 HE=F	Lean Hog Futures,Feb-2027	us	USX	59	16503	103.35	49.825	23107
 GF=F	Feeder Cattle Futures,Mar-2027	us	USX	324.9	6215	378.5	315.125	4997
 ```
