@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: SR3Z26.CME, SR3H27.CME, SR3M27.CME, SR3U27.CME, SR3Z27.CME, SR3H28.CME, SR3M28.CME, SR3U28.CME, SR3Z28.CME, ZT=F
-timestamp: 2026-12-28T10:32:14.033727
+timestamp: 2026-12-28T10:47:11.672223
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	prev_close	volume	week_52_high	week_52_low	avg_volume
-SR3Z26.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.6875	95.6825	16587	95.69	95.6825	
-SR3H27.CME	Three-Month SOFR Futures,Mar-20	us	USD	95.37	95.36	22030	95.38	95.36	
-SR3M27.CME	Three-Month SOFR Futures,Jun-20	us	USD	95.205	95.2	30049	95.225	95.2	
-SR3U27.CME	Three-Month SOFR Futures,Sep-20	us	USD	95.19	95.185	22811	95.22	95.185	
-SR3Z27.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.25	95.245	24830	95.285	95.24	
-SR3H28.CME	Three-Month SOFR Futures,Mar-20	us	USD	95.345	95.335	17783	95.375	95.33	
-SR3M28.CME	Three-Month SOFR Futures,Jun-20	us	USD	95.43	95.415	20778	95.46	95.41	
-SR3U28.CME	Three-Month SOFR Futures,Sep-20	us	USD	95.48	95.47	16864	95.515	95.465	
-SR3Z28.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.51	95.5	16218	95.545	95.5	
-ZT=F	2-Year T-Note Futures,Mar-2027	us	USD	101.7578		80516	104.5391	101.5469	909837
+SR3Z26.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.685	95.6825	16613	95.69	95.6825	
+SR3H27.CME	Three-Month SOFR Futures,Mar-20	us	USD	95.365	95.36	22560	95.38	95.36	
+SR3M27.CME	Three-Month SOFR Futures,Jun-20	us	USD	95.205	95.2	30534	95.225	95.2	
+SR3U27.CME	Three-Month SOFR Futures,Sep-20	us	USD	95.19	95.185	23684	95.22	95.185	
+SR3Z27.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.25	95.245	25406	95.285	95.24	
+SR3H28.CME	Three-Month SOFR Futures,Mar-20	us	USD	95.34	95.335	18189	95.375	95.33	
+SR3M28.CME	Three-Month SOFR Futures,Jun-20	us	USD	95.425	95.415	21236	95.46	95.41	
+SR3U28.CME	Three-Month SOFR Futures,Sep-20	us	USD	95.48	95.47	17247	95.515	95.465	
+SR3Z28.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.51	95.5	16570	95.545	95.5	
+ZT=F	2-Year T-Note Futures,Mar-2027	us	USD	101.7539		81476	104.5391	101.5469	909837
 ```
