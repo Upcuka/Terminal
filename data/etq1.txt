@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: SPY, QQQ, IWM, VTI, ACWI, EFA, EEM, VEA, VWO, VXUS
-timestamp: 2026-12-28T09:17:28.272535
+timestamp: 2026-12-28T09:32:25.043453
 source: yfinance
 successful_count: 10
 failed_count: 0
