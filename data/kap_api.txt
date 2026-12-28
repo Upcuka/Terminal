@@ -1,10 +1,20 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 17:02 Istanbul
+updated: 2026-12-28 17:22 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 17:22		MERKEZİ KAYIT KURULUŞU A.Ş.	Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri	Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/Nakdi Uzlaşı Ödeme İşlemleri	Borsa/kurum	STT	-				1718098
+2026-12-28 17:22	ISP	İŞ PORTFÖY YÖNETİMİ A.Ş.	Fon Kurucusu Tarafından Yapılan Pay Alım Satım Bildirimi	PAY ALIM / SATIM İŞLEMLERİNE İLİŞKİN ÖZEL DURUM AÇIKLAMASI	Özel durum	ODA	-				1718097
+2026-12-28 17:21	ISP	İŞ PORTFÖY YÖNETİMİ A.Ş.	Fon Kurucusu Tarafından Yapılan Pay Alım Satım Bildirimi	PAY ALIM / SATIM İŞLEMLERİNE İLİŞKİN ÖZEL DURUM AÇIKLAMASI	Özel durum	ODA	-				1718094
+2026-12-28 17:16	MANAS	MANAS ENERJİ YÖNETİMİ SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	Olağanüstü Genel Kurul Toplantısı Yapılması Talebi Hakkında	Özel durum	ODA	-				1718087
+2026-12-28 17:12	BUCIM	BURSA ÇİMENTO FABRİKASI A.Ş.	Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim	Rüçhan haklarının kullanımından sonra kalan payların Borsada satışı	Özel durum	STT	-				1718085
+2026-12-28 17:08	DGGYO	DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Nexent Bank N.V. (önceki ünvanı Credit Europe Bank N.V.) Kredisi Hk.	Özel durum	ODA	-				1718083
+2026-12-28 17:05	EUKYO	EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	25.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 51. Hafta				1718075
+2026-12-28 17:04	EUKYO	EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1718074
+2026-12-28 17:03	ENJSA	ENERJİSA ENERJİ A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRSENSA62915 ISIN Kodlu Tahvilin 2. Kupon Faiz Oranının Belirlenmesi.	Özel durum	STT	-				1718073
+2026-12-28 17:03	HLGYO	HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Esas Sözleşme	Esas Sözleşme	Diğer	ODA	-			1	1718072
 2026-12-28 17:02	ETYAT	EURO TREND YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	25.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 51. Hafta				1718065
 2026-12-28 17:02	HLGYO	HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim	Bedelsiz Sermaye Artırımına İlişkin Esas Sözleşme Değişikliğinin Tescili	Özel durum	STT	-			2	1718064
 2026-12-28 17:02	ETYAT	EURO TREND YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1718060
