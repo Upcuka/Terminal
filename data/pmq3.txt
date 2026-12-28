@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: VNQ, REET, IGF, IPO, ARKK, PAVE, VNQI, SRVR
-timestamp: 2026-12-28T11:47:17.353620
+timestamp: 2026-12-28T11:58:22.560828
 source: yfinance
 successful_count: 8
 failed_count: 0

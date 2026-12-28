@@ -1,10 +1,18 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 14:02 Istanbul
+updated: 2026-12-28 14:57 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 14:51	ISVEA	İSVEA SERAMİK VE BANYO ÜRÜNLERİ SANAYİ A.Ş.	Bağımsız Denetim Kuruluşunun Belirlenmesi	Bağımsız Denetim Kuruluşunun Genel Kurul Tarafından Onaylanması	Özel durum	ODA	-				1717830
+2026-12-28 14:51	ISVEA	İSVEA SERAMİK VE BANYO ÜRÜNLERİ SANAYİ A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	Olağanüstü Genel Kurul Toplantısı Sonucu	Özel durum	STT	-			5	1717829
+2026-12-28 14:51	SOHOE	SOHO GİYİM VE ENERJİ A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Yönetim Kurulu Komiteleri	Diğer	ODA	-				1717828
+2026-12-28 14:50	SOHOE	SOHO GİYİM VE ENERJİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1717827
+2026-12-28 14:42	CWENE	CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.	Yeni İş İlişkisi	Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında	Özel durum	ODA	-				1717795
+2026-12-28 14:31	VESTL	VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	Finansal Yeniden Yapılandırma Müzakerelerinin Tamamlanması Hakkında	Özel durum	ODA	-				1717787
+2026-12-28 14:17	INFO,IYF	İNFO YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	İnfo Yatırım Varantları Piyasa Yapıcı Alım Satım İşlemleri Bildirimi	Özel durum	ODA	-			1	1717785
+2026-12-28 14:03	TKNSA	TEKNOSA İÇ VE DIŞ TİCARET A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	Olağanüstü Genel Kurul Toplantısı Tescil Süreci Hakkında	Özel durum	STT	-			4	1717778
 2026-12-28 14:00	DOHOL	DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1717772
 2026-12-28 13:57	FORMT	FORMET METAL VE CAM SANAYİ A.Ş.	Özel Durum Açıklaması	Proline A.Ş. şirket hisselerinin tamamının alınması	Özel durum	ODA	-				1717769
 2026-12-28 13:46	NETCD	NETCAD YAZILIM A.Ş.	Özel Durum Açıklaması	Teknolojik Gelişmeler	Özel durum	ODA	-				1717765
@@ -939,9 +947,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 12:57	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-			1	1714917
 2026-12-22 12:57	ZKBVR	ZKB VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDZKBVA2638 ISIN Kodlu Yurtiçi Kira Sertifikası İhracının Vade Uzatımı Hk.	Özel durum	STT	-				1714916
 2026-12-22 12:57	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-				1714915
-2026-12-22 12:56	HLGYO	HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Kredi Derecelendirmesi	Kredi Derecelendirme Sözleşmesinin Yenilenmesi Hk.	Özel durum	ODA	-				1714914
-2026-12-22 12:55	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-			1	1714912
-2026-12-22 12:55	HLGYO	HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim İlkelerine Uyum Derecelendirme Sözleşmesinin Yenilenmesi Hk.	Özel durum	ODA	-				1714911
-2026-12-22 12:52	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	İş Yatırım Sertifika ve Varant Alım Satım İşlemleri	Özel durum	ODA	-			1	1714909
-2026-12-22 12:42		BORSA İSTANBUL A.Ş.	Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri	-	Borsa/kurum	ODA	-				1714905
 ```
