@@ -1,19 +1,19 @@
 ## metadata
 market: us
 symbols: BZG27.NYM, BZH27.NYM, BZJ27.NYM, BZK27.NYM, BZM27.NYM, BZN27.NYM, BZV27.NYM, BZF28.NYM
-timestamp: 2026-12-25T19:52:46.022604
+timestamp: 2026-12-28T06:02:12.208263
 source: yfinance
 successful_count: 8
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	prev_close	volume	week_52_high	week_52_low	avg_volume
-BZG27.NYM	Brent Crude Oil Last Day Financ	us	USD	90.8	90.8	7435	110.41	59.42	24368
-BZH27.NYM	Brent Crude Oil Last Day Financ	us	USD	88.22	88.22	18920	106.88	59.49	22939
-BZJ27.NYM	Brent Crude Oil Last Day Financ	us	USD	86.09	86.09	6747	103.66	59.58	14998
-BZK27.NYM	Brent Crude Oil Last Day Financ	us	USD	84.43	84.43	4060	101.21	59.69	11879
-BZM27.NYM	Brent Crude Oil Last Day Financ	us	USD	82.96	82.96	5496	98.73	59.8	14460
-BZN27.NYM	Brent Crude Oil Last Day Financ	us	USD	81.58	81.58	3477	96.23	59.88	6163
-BZV27.NYM	Brent Crude Oil Last Day Financ	us	USD	77.96	77.96	464	90.72	60.28	804
-BZF28.NYM	Brent Crude Oil Last Day Financ	us	USD	75.11	75.11	59	87.03	60.69	134
+BZG27.NYM	Brent Crude Oil Last Day Financ	us	USD	90.78	90.8	1106	110.41	59.42	24368
+BZH27.NYM	Brent Crude Oil Last Day Financ	us	USD	88.27	88.22	3726	106.88	59.49	22939
+BZJ27.NYM	Brent Crude Oil Last Day Financ	us	USD	86.1	86.09	1965	103.66	59.58	14998
+BZK27.NYM	Brent Crude Oil Last Day Financ	us	USD	84.42	84.43	1398	101.21	59.69	11879
+BZM27.NYM	Brent Crude Oil Last Day Financ	us	USD	82.93	82.96	1675	98.73	59.8	14460
+BZN27.NYM	Brent Crude Oil Last Day Financ	us	USD	81.34	81.58	509	96.23	59.88	6163
+BZV27.NYM	Brent Crude Oil Last Day Financ	us	USD	77.87	77.96	48	90.72	60.28	804
+BZF28.NYM	Brent Crude Oil Last Day Financ	us	USD	75.7	75.11	59	87.03	60.69	134
 ```
