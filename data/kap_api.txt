@@ -1,10 +1,15 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 13:15 Istanbul
+updated: 2026-12-28 14:02 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 14:00	DOHOL	DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1717772
+2026-12-28 13:57	FORMT	FORMET METAL VE CAM SANAYİ A.Ş.	Özel Durum Açıklaması	Proline A.Ş. şirket hisselerinin tamamının alınması	Özel durum	ODA	-				1717769
+2026-12-28 13:46	NETCD	NETCAD YAZILIM A.Ş.	Özel Durum Açıklaması	Teknolojik Gelişmeler	Özel durum	ODA	-				1717765
+2026-12-28 13:34		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1717761
+2026-12-28 13:29	KTKVK	KT KİRA SERTİFİKALARI VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDKTVKA2916 ISIN Kodlu Yurtiçi Kira Sertifikası İhracının Nitelikli Yatırımcıya Satışının Tamamlanması	Özel durum	STT	-				1717758
 2026-12-28 13:15	CWENE	CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.	Yeni İş İlişkisi	Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında	Özel durum	ODA	-				1717738
 2026-12-28 13:08		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1717735
 2026-12-28 12:10	OYAYO	OYAK YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	25.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 51. Hafta				1717708
@@ -939,7 +944,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 12:55	HLGYO	HALK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim İlkelerine Uyum Derecelendirme Sözleşmesinin Yenilenmesi Hk.	Özel durum	ODA	-				1714911
 2026-12-22 12:52	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	İş Yatırım Sertifika ve Varant Alım Satım İşlemleri	Özel durum	ODA	-			1	1714909
 2026-12-22 12:42		BORSA İSTANBUL A.Ş.	Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri	-	Borsa/kurum	ODA	-				1714905
-2026-12-22 12:28	TRCAS	TURCAS HOLDİNG A.Ş.	Özel Durum Açıklaması	%30 Oranındaki İştirakimiz Shell & Turcas Petrol A.Ş.?deki Kâr Dağıtımı Hakkında	Özel durum	ODA	-				1714895
-2026-12-22 12:21	PRFFK	PARAFİNANS FAKTORİNG A.Ş.	İhraç Tavanına İlişkin Bildirim	İhraç Limit Başvurusu Hak.	Özel durum	STT	-			1	1714891
-2026-12-22 12:17	AYTEM,YYA	AYTEMİZ YATIRIM BANKASI A.Ş.	Genel Kurul Bildirimi	Olağanüstü Genel Kurul Bildirimi	Özel durum	ODA	-				1714882
 ```
