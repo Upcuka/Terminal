@@ -1,7 +1,7 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 12:16 Istanbul
+updated: 2026-12-28 13:02 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
@@ -943,9 +943,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 12:05	VKFYO	VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Şirketimizin BİAŞ'da oluşan ağırlıklı ortalama fiyatın, pay başına net aktif değerin 2 katını aşması sebebiyle yapılan açıklamadır.	Özel durum	ODA	-			2	1714857
 2026-12-22 12:02	ZKBVR	ZKB VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDZKBVA2638 ISIN Kodlu Yurtiçi Kira Sertifikası İhracının Vade Uzatımı Hk.	Özel durum	STT	-				1714851
 2026-12-22 11:59	DYBNK	D YATIRIM BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Nitelikli Yatırımcılara Yapılan Borçlanma Aracı İhracı	Özel durum	STT	-				1714844
-2026-12-22 11:52	BORLS	BORLEASE OTOMOTİV A.Ş.	Özel Durum Açıklaması	Sürdürülebilirlik Raporunun Denetimini Yapacak Kuruluşun Belirlenmesi Hakkında	Özel durum	ODA	-				1714829
-2026-12-22 11:49	NETGL	NET GLOBAL ENDÜSTRİYEL YATIRIMLAR A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1714828
-2026-12-22 11:46	AKBNK	AKBANK T.A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	XS3412557160 ISIN Kodlu Tahvilin Kupon Ödemesi	Özel durum	STT	-				1714824
-2026-12-22 11:34	CAGFA	ÇAĞDAŞ FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRSCGDFA2616 ISIN Kodlu İhracın 4.Kupon Ödemesi ve İtfasının Gerçekleştirilmesi	Özel durum	STT	-				1714803
-2026-12-22 11:19		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714777
 ```
