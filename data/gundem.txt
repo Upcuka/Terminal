@@ -1,12 +1,12 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-29 03:17 Istanbul
+updated: 2026-12-29 05:33 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
 2026-12-29	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 29 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-aralik-2026-1757688
-2026-12-29	Politika	Sağlık hizmetlerinde yeni denetim modeli Resmi Gazete’de	NTV	https://www.ntv.com.tr/turkiye/saglik-hizmetlerinde-yeni-denetim-modeli-resmi-gazetede-1757693
-2026-12-29	Politika	Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik	NTV	https://www.ntv.com.tr/turkiye/uluslararasi-saglik-turizmi-ve-turistin-sagligi-yonetmeliginden-degisiklik-1757692
+2026-12-29	Politika	Özgür Özel'den cumhurbaşkanı adayı açıklaması. "En güçlü aday kimse o olacak"	NTV	https://www.ntv.com.tr/turkiye/ozgur-ozelden-cumhurbaskani-adayi-aciklamasi-en-guclu-aday-kimse-o-olacak-1757698
+2026-12-29	Politika	Otoparkta yangın paniği. 4 araç zarar gördü, 20 TIR yanmaktan kurtarıldı	NTV	https://www.ntv.com.tr/turkiye/otoparkta-yangin-panigi-4-arac-zarar-gordu-20-tir-yanmaktan-kurtarildi-1757697
 2026-12-29	Politika	Küba liderinden ABD'nin saldırısı sonrası 'egemenlik' mesajı: 'Vazgeçmeyeceğiz'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/kuba-liderinden-abd-nin-saldirisi-sonrasi-egemenlik-mesaji-vazgecmeyecegiz-2568798
 2026-12-29	Politika	ABD'nin Dışişleri Bakanı Rubio, Küba saldırısına ilişkin ifade verecek	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/abd-nin-disisleri-bakani-rubio-kuba-saldirisina-iliskin-ifade-verecek-2568797
 2026-12-28	Politika	ABD Küba'ya saldırdı, dünyadan tepkiler yükseldi: Mamdani'den sert çıkış, Kongre'de itiraz, sokaklarda protesto!	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/abd-kuba-ya-saldirdi-dunyadan-tepkiler-yukseldi-mamdani-den-sert-cikis-kongre-de-itiraz-sokaklarda-protesto-2568793
@@ -16,12 +16,12 @@ date	category	headline	source	url
 2026-12-28	Ekonomi	THY'den KKTC seferlerinde avantajlı bilet kampanyası	AA	https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548
 2026-12-28	Ekonomi	60 saniyede ekonomide bugün (28 Aralık 2026)	AA	https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547
 2026-12-28	Ekonomi	Lojistik sektörü "Dijital Dönüşüm Programı"nı değerlendirdi	AA	https://www.aa.com.tr/tr/ekonomi/lojistik-sektoru-dijital-donusum-programini-degerlendirdi/4173501
+2026-12-29	Dünya	Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı	AA	https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098
 2026-12-29	Dünya	Küba Devlet Başkanı Diaz-Canel: (ABD'nin diyalog iddiaları) Tamamen asılsız	AA	https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094
 2026-12-29	Dünya	UKMTO: Hürmüz Boğazı'nda bir tanker kimliği belirsiz bir mühimmatla vuruldu	AA	https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu/4174077
 2026-12-29	Dünya	Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık	AA	https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063
 2026-12-28	Dünya	İsrail askerlerinin işgal altındaki Batı Şeria'nın Tubas kentinde açtığı ateş sonucu 2 Filistinli yaralandı	AA	https://www.aa.com.tr/tr/dunya/israil-askerlerinin-isgal-altindaki-bati-serianin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi/4174045
 2026-12-28	Dünya	Yunanistan'da grip ve Kovid-19 salgını nedeniyle hastanelerde maske zorunluluğu başladı	AA	https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043
-2026-12-28	Dünya	Belçika'da Fransızca konuşan topluluğun hükümeti siber saldırıya uğradı	AA	https://www.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042
 2026-12-28	Spor	Galatasaray Kulübü Başkanı Özbek: Kadın basketbolda bu sene çok iddialıyız	AA	https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007
 2026-12-28	Spor	Cristiano Ronaldo'dan Arda Güler'e övgü	AA	https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000
 2026-12-28	Spor	Fabinho ve Onana, Trabzonspor'da başarıya odaklandı	AA	https://www.aa.com.tr/tr/spor/fabinho-ve-onana-trabzonsporda-basariya-odaklandi/4173971
