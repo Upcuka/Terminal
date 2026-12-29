@@ -1,6 +1,6 @@
 ## metadata
 source: sector-index closes; monthly bars to Jul 2026, weekly to Oct, daily since 2 Nov 2026 (TradingView), then data/bsq*.txt
-updated: 2026-12-26 01:50 Istanbul
+updated: 2026-12-29 03:19 Istanbul
 ## data
 ```tsv
 symbol	date	high	low	close
@@ -1012,6 +1012,7 @@ XU100	2026-12-22	11090.09	10917.11	10929.59
 XU100	2026-12-23	11016.72	10926.75	10949.43
 XU100	2026-12-24	11141.61	11014.41	11094.44
 XU100	2026-12-25	11129.64	11049.35	11073.51
+XU100	2026-12-28	11154.16	10980.18	11045.63
 XULAS	2025-12-31	36486.8	34242.13	34500.04
 XULAS	2026-01-30	39156.15	34637.83	38746.53
 XULAS	2026-02-27	43148.24	37602.64	38111.92
