@@ -1,31 +1,31 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-28 17:25 Istanbul
+updated: 2026-12-29 03:17 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-28	Politika	Esenyurt'ta 11 katlı bina yıkım sırasında yola çöktü	NTV	https://www.ntv.com.tr/turkiye/esenyurtta-11-katli-bina-yikim-sirasinda-yola-coktu-1757648
-2026-12-28	Politika	ABK davasının gizli tanığı 'Ü5' ilk kez hakim karşısına çıktı! İfadesinin polislerce hazırlandığını ileri sürdü: 'Soylu'nun adını ezberlettiler'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/abk-davasinin-gizli-tanigi-u5-ilk-kez-hakim-karsisina-cikti-ifadesinin-polislerce-hazirlandigini-ileri-surdu-soylu-nun-adini-ezberlettiler-2568736
-2026-12-28	Politika	ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız	NTV	https://www.ntv.com.tr/turkiye/abdnin-kubaya-saldirisi-omer-celik-ilkesel-olarak-karsisindayiz-1757661
-2026-12-28	Politika	2 haftada yüzde 4'lük düşüş. Baraj doluluk oranlarında son durum	NTV	https://www.ntv.com.tr/turkiye/galeri-2-haftada-yuzde-4luk-dusus-baraj-doluluk-oranlarinda-son-durum-1757642
-2026-12-28	Politika	AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/akp-sozcusu-omer-celik-kuba-nin-egemenligine-donuk-saldirilar-kabul-edilemez-2568724
-2026-12-28	Politika	Fon mağdurları Ankara'da buluştu: 'Değer kaybı nasıl telafi edilecek?'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/fon-magdurlari-ankara-da-bulustu-deger-kaybi-nasil-telafi-edilecek-2568720
+2026-12-29	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 29 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-aralik-2026-1757688
+2026-12-29	Politika	Sağlık hizmetlerinde yeni denetim modeli Resmi Gazete’de	NTV	https://www.ntv.com.tr/turkiye/saglik-hizmetlerinde-yeni-denetim-modeli-resmi-gazetede-1757693
+2026-12-29	Politika	Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik	NTV	https://www.ntv.com.tr/turkiye/uluslararasi-saglik-turizmi-ve-turistin-sagligi-yonetmeliginden-degisiklik-1757692
+2026-12-29	Politika	Küba liderinden ABD'nin saldırısı sonrası 'egemenlik' mesajı: 'Vazgeçmeyeceğiz'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/kuba-liderinden-abd-nin-saldirisi-sonrasi-egemenlik-mesaji-vazgecmeyecegiz-2568798
+2026-12-29	Politika	ABD'nin Dışişleri Bakanı Rubio, Küba saldırısına ilişkin ifade verecek	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/abd-nin-disisleri-bakani-rubio-kuba-saldirisina-iliskin-ifade-verecek-2568797
+2026-12-28	Politika	ABD Küba'ya saldırdı, dünyadan tepkiler yükseldi: Mamdani'den sert çıkış, Kongre'de itiraz, sokaklarda protesto!	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/abd-kuba-ya-saldirdi-dunyadan-tepkiler-yukseldi-mamdani-den-sert-cikis-kongre-de-itiraz-sokaklarda-protesto-2568793
+2026-12-28	Ekonomi	Borsa günü düşüşle tamamladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4173800
 2026-12-28	Ekonomi	Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk	AA	https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661
 2026-12-28	Ekonomi	Bakan Işıkhan: İş sağlığı ve güvenliğinin bir yükümlülükten öte bir yaşam kültürü haline gelmesini istiyoruz	AA	https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579
 2026-12-28	Ekonomi	THY'den KKTC seferlerinde avantajlı bilet kampanyası	AA	https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548
 2026-12-28	Ekonomi	60 saniyede ekonomide bugün (28 Aralık 2026)	AA	https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547
 2026-12-28	Ekonomi	Lojistik sektörü "Dijital Dönüşüm Programı"nı değerlendirdi	AA	https://www.aa.com.tr/tr/ekonomi/lojistik-sektoru-dijital-donusum-programini-degerlendirdi/4173501
-2026-12-28	Ekonomi	Akkuyu NGS'de üretilecek ilk elektriğin 4 ay içinde şebekeye verilmesi planlanıyor	AA	https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241
-2026-12-28	Dünya	İsrail Başbakanı Eisenkot, Gazze'deki hastaneleri hedef gösteren ordu sözcüsünü, yeni devlet sözcüsü yaptı	AA	https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-gazzedeki-hastaneleri-hedef-gosteren-ordu-sozcusunu-yeni-devlet-sozcusu-yapti/4173693
-2026-12-28	Dünya	Filistin'den yeni İsrail hükümetine "saldırı politikalarını sürdürme" tepkisi	AA	https://www.aa.com.tr/tr/dunya/filistinden-yeni-israil-hukumetine-saldiri-politikalarini-surdurme-tepkisi/4173669
-2026-12-28	Dünya	Belçika'da grip, Kovid-19 ve RSV'nin aynı dönemde yayılması sağlık sistemini zorluyor	AA	https://www.aa.com.tr/tr/dunya/belcikada-grip-kovid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor/4173598
-2026-12-28	Dünya	İsrail'in Gazze'ye saldırılarında hayatını kaybeden Filistinlilerin sayısı 75 bine ulaştı	AA	https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti/4173591
-2026-12-28	Dünya	Kongo Demokratik Cumhuriyeti'nde Ebola salgınında ölü sayısı 7 bini aştı	AA	https://www.aa.com.tr/tr/dunya/kongo-demokratik-cumhuriyetinde-ebola-salgininda-olu-sayisi-7-bini-asti/4173589
-2026-12-28	Dünya	ABD Başkanı Trump, misilleme olmaması durumunda Küba'ya ilave saldırı planlanmadığını belirtti	AA	https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti/4173575
-2026-12-28	Spor	Ziraat Türkiye Kupası'nda son 16 turu maçlarının programı açıklandı	AA	https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-maclarinin-programi-aciklandi/4173640
-2026-12-28	Spor	Dünya Spor Zirvesi, Dubai'de başladı	AA	https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-dubaide-basladi/4173633
-2026-12-28	Spor	2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün başladı	AA	https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-basladi/4173556
-2026-12-28	Spor	Fenerbahçe'de Marco Asensio ve Ognjen Mimovic, Antalya kamp kadrosuna dahil edilmedi	AA	https://www.aa.com.tr/tr/spor/fenerbahcede-marco-asensio-ve-ognjen-mimovic-antalya-kamp-kadrosuna-dahil-edilmedi/4173373
-2026-12-28	Spor	Kocaelispor'da defans oyuncusu Uğur Kaan Yıldız'ın sözleşmesi uzatıldı	AA	https://www.aa.com.tr/tr/spor/kocaelisporda-defans-oyuncusu-ugur-kaan-yildizin-sozlesmesi-uzatildi/4173293
-2026-12-28	Spor	Feyzullah Aktürk güreşin her dalında iddialı	AA	https://www.aa.com.tr/tr/spor/feyzullah-akturk-guresin-her-dalinda-iddiali/4173142
+2026-12-29	Dünya	Küba Devlet Başkanı Diaz-Canel: (ABD'nin diyalog iddiaları) Tamamen asılsız	AA	https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094
+2026-12-29	Dünya	UKMTO: Hürmüz Boğazı'nda bir tanker kimliği belirsiz bir mühimmatla vuruldu	AA	https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu/4174077
+2026-12-29	Dünya	Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık	AA	https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063
+2026-12-28	Dünya	İsrail askerlerinin işgal altındaki Batı Şeria'nın Tubas kentinde açtığı ateş sonucu 2 Filistinli yaralandı	AA	https://www.aa.com.tr/tr/dunya/israil-askerlerinin-isgal-altindaki-bati-serianin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi/4174045
+2026-12-28	Dünya	Yunanistan'da grip ve Kovid-19 salgını nedeniyle hastanelerde maske zorunluluğu başladı	AA	https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043
+2026-12-28	Dünya	Belçika'da Fransızca konuşan topluluğun hükümeti siber saldırıya uğradı	AA	https://www.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042
+2026-12-28	Spor	Galatasaray Kulübü Başkanı Özbek: Kadın basketbolda bu sene çok iddialıyız	AA	https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007
+2026-12-28	Spor	Cristiano Ronaldo'dan Arda Güler'e övgü	AA	https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000
+2026-12-28	Spor	Fabinho ve Onana, Trabzonspor'da başarıya odaklandı	AA	https://www.aa.com.tr/tr/spor/fabinho-ve-onana-trabzonsporda-basariya-odaklandi/4173971
+2026-12-28	Spor	2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda üçüncü gün tamamlandı	AA	https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-tamamlandi/4173953
+2026-12-28	Spor	Arda Güler "Maradona Ödülü"nün sahibi oldu	AA	https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951
+2026-12-28	Spor	Basketbol Halkbank Kadınlar Türkiye Kupası finalinde Galatasaray Çağdaş Faktoring şampiyon oldu	AA	https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813
 ```
